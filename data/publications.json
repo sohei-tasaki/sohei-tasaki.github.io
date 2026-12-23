@@ -1,0 +1,6985 @@
+{
+  "updatedAt": "2026-12-23",
+  "items": [
+    {
+      "type": "published_papers",
+      "id": "55627120",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "General conditions for traveling wave formation and morphology in cell populations with chemotaxis toward consumable resources",
+          "en": "General conditions for traveling wave formation and morphology in cell populations with chemotaxis toward consumable resources"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Zexu Li"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Changwook Yoon"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ],
+          "en": [
+            {
+              "name": "Zexu Li"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Changwook Yoon"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "last",
+          "corresponding"
+        ],
+        "publication_date": "2026-12-08",
+        "publication_name": {
+          "ja": "arXiv",
+          "en": "arXiv"
+        },
+        "is_international_collaboration": true,
+        "identifiers": {
+          "doi": [
+            "10.48550/arXiv.2612.08799"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.48550/arXiv.2612.08799",
+            "is_downloadable": true,
+            "embargo_date": "2026-12-08"
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "54759295",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Turing patterns on non-fluctuating surfaces under mechanical stresses",
+          "en": "Turing patterns on non-fluctuating surfaces under mechanical stresses"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Fumitake Kato"
+            },
+            {
+              "name": "Hiroshi Koibuchi"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Tetsuya Uchimoto"
+            }
+          ],
+          "en": [
+            {
+              "name": "Fumitake Kato"
+            },
+            {
+              "name": "Hiroshi Koibuchi"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Tetsuya Uchimoto"
+            }
+          ]
+        },
+        "publisher": {
+          "en": "Elsevier BV"
+        },
+        "publication_date": "2026-10",
+        "publication_name": {
+          "ja": "Physica A: Statistical Mechanics and its Applications",
+          "en": "Physica A: Statistical Mechanics and its Applications"
+        },
+        "starting_page": "132137",
+        "ending_page": "132137",
+        "referee": true,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1016/j.physa.2026.132137"
+          ],
+          "issn": [
+            "0378-4371"
+          ],
+          "arxiv_id": [
+            "arXiv:2604.26309"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1016/j.physa.2026.132137",
+            "is_downloadable": false
+          },
+          {
+            "label": "arxiv",
+            "@id": "http://arxiv.org/abs/arXiv:2604.26309",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "54759294",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Model-based optimization of bacterial motility strategies for maximizing population yield",
+          "en": "Model-based optimization of bacterial motility strategies for maximizing population yield"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Peize Yu"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ],
+          "en": [
+            {
+              "name": "Peize Yu"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "last",
+          "corresponding"
+        ],
+        "description": {
+          "en": "Bacterial motility is a fundamental trait for territorial expansion and resource acquisition. While existing models of nutrient-dependent motility often do not explicitly account for the metabolic costs associated with motility, these costs become critical in nutrient-limited or closed systems. In this study, we developed a mathematical framework using partial differential equations (PDEs) that explicitly incorporates the energetic trade-offs of motility. By formulating an optimization problem focused on maximizing population yield---defined by the total cell count---we evaluated various motility strategies across different environmental contexts. Our results demonstrate that the optimal motility response is highly sensitive to resource distribution. Specifically, we show that in unpredictable environments, a non-monotonic motility response emerges as the optimal strategy, providing a robust theoretical explanation for dose-response curves observed in experimental microbiology. This framework serves as a powerful, interpretable tool for predicting bacterial behavior in resource-constrained ecosystems and offers new insights into how such adaptive strategies are shaped by environmental pressures."
+        },
+        "publication_date": "2026-07-24",
+        "publication_name": {
+          "ja": "arXiv",
+          "en": "arXiv"
+        },
+        "identifiers": {
+          "doi": [
+            "10.48550/arXiv.2607.21884"
+          ],
+          "arxiv_id": [
+            "arXiv:2607.21884"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.48550/arXiv.2607.21884",
+            "is_downloadable": false
+          },
+          {
+            "label": "arxiv",
+            "@id": "http://arxiv.org/abs/arXiv:2607.21884",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://arxiv.org/abs/2607.21884v1",
+            "label": "url",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://arxiv.org/pdf/2607.21884v1",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "51646435",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Necessary and sufficient condition for hysteresis in the mathematical model of the cell type regulation of <i>Bacillus subtilis</i>",
+          "en": "Necessary and sufficient condition for hysteresis in the mathematical model of the cell type regulation of <i>Bacillus subtilis</i>"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Izumi Takagi"
+            },
+            {
+              "name": "Jun-ichi Wakita"
+            },
+            {
+              "name": "Wataru Shoji"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Izumi Takagi"
+            },
+            {
+              "name": "Jun-ichi Wakita"
+            },
+            {
+              "name": "Wataru Shoji"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "corresponding"
+        ],
+        "publisher": {
+          "en": "Springer Science and Business Media LLC"
+        },
+        "publication_date": "2025-12-02",
+        "publication_name": {
+          "ja": "Journal of Mathematical Biology",
+          "en": "Journal of Mathematical Biology"
+        },
+        "volume": "92",
+        "number": "1",
+        "referee": true,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1007/s00285-025-02316-8"
+          ],
+          "issn": [
+            "0303-6812"
+          ],
+          "e_issn": [
+            "1432-1416"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1007/s00285-025-02316-8",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://link.springer.com/content/pdf/10.1007/s00285-025-02316-8.pdf",
+            "label": "url",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://link.springer.com/article/10.1007/s00285-025-02316-8/fulltext.html",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "50428824",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Symmetry breaking bifurcation and the stability of stationary solutions of a phase-field model",
+          "en": "Symmetry breaking bifurcation and the stability of stationary solutions of a phase-field model"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Yasuhito Miyamoto"
+            },
+            {
+              "name": "Tatsuki Mori"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Tohru Tsujikawa"
+            },
+            {
+              "name": "Shoji Yotsutani"
+            }
+          ],
+          "en": [
+            {
+              "name": "Yasuhito Miyamoto"
+            },
+            {
+              "name": "Tatsuki Mori"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Tohru Tsujikawa"
+            },
+            {
+              "name": "Shoji Yotsutani"
+            }
+          ]
+        },
+        "publisher": {
+          "en": "Elsevier BV"
+        },
+        "publication_date": "2025-10",
+        "publication_name": {
+          "ja": "Journal of Differential Equations",
+          "en": "Journal of Differential Equations"
+        },
+        "volume": "441",
+        "starting_page": "113500",
+        "ending_page": "113500",
+        "referee": true,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1016/j.jde.2025.113500"
+          ],
+          "issn": [
+            "0022-0396"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1016/j.jde.2025.113500",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "42290105",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Migrating mesoderm cells self-organize into a dynamic meshwork structure during chick gastrulation",
+          "en": "Migrating mesoderm cells self-organize into a dynamic meshwork structure during chick gastrulation"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Yukiko Nakaya"
+            },
+            {
+              "name": "Mitsusuke Tarama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Ayako Isomura-Matoba"
+            },
+            {
+              "name": "Tatsuo Shibata"
+            }
+          ],
+          "en": [
+            {
+              "name": "Yukiko Nakaya"
+            },
+            {
+              "name": "Mitsusuke Tarama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Ayako Isomura-Matoba"
+            },
+            {
+              "name": "Tatsuo Shibata"
+            }
+          ]
+        },
+        "description": {
+          "en": "Migration of cell populations is a fundamental process in morphogenesis and disease. The mechanisms of collective cell migration of epithelial cell populations have been well studied. It remains unclear, however, how the highly motile mesenchymal cells, which migrate extensively throughout the embryo, are connected with each other and coordinated as a collective. During chick gastrulation, cells emerging from the primitive streak and migrating in the 3D space between ectoderm and endoderm (mesoderm region) exhibit a novel form of collective migration. Using live imaging and quantitative analysis, such as topological data analysis (TDA), we found that these cells undergo a novel form of collective migration, in which they form a meshwork structure while moving away from the primitive streak. Overexpressing a mutant form of N-cadherin was associated with reduced speed of tissue progression and directionality of the collective cell movement, whereas the speed of individual cells remains unchanged. To investigate how this meshwork arises, we utilized an agent-based theoretical model, which suggests that cell elongation, cell-cell adhesion, and cell density are the key parameters for the meshwork formation. These data provide novel insights into how a supracellular structure of migrating mesenchymal cells may arise in loosely connected cell populations."
+        },
+        "publisher": {
+          "en": "eLife Sciences Publications, Ltd"
+        },
+        "publication_date": "2025-08-21",
+        "publication_name": {
+          "ja": "eLife",
+          "en": "eLife"
+        },
+        "volume": "14",
+        "starting_page": "e84749",
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "is_international_journal": true,
+        "identifiers": {
+          "doi": [
+            "10.7554/elife.84749"
+          ],
+          "e_issn": [
+            "2050-084X"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.7554/elife.84749",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "49179093",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Turing patterns on polymerized membranes: a coarse-grained lattice modelling with internal degree of freedom for polymer direction",
+          "en": "Turing patterns on polymerized membranes: a coarse-grained lattice modelling with internal degree of freedom for polymer direction"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Fumitake Kato"
+            },
+            {
+              "name": "Hiroshi Koibuchi"
+            },
+            {
+              "name": "Elie Bretin"
+            },
+            {
+              "name": "Camille Carvalho"
+            },
+            {
+              "name": "Roland Denis"
+            },
+            {
+              "name": "Simon Masnou"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Tetsuya Uchimoto"
+            }
+          ],
+          "en": [
+            {
+              "name": "Fumitake Kato"
+            },
+            {
+              "name": "Hiroshi Koibuchi"
+            },
+            {
+              "name": "Elie Bretin"
+            },
+            {
+              "name": "Camille Carvalho"
+            },
+            {
+              "name": "Roland Denis"
+            },
+            {
+              "name": "Simon Masnou"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Tetsuya Uchimoto"
+            }
+          ]
+        },
+        "description": {
+          "en": "We numerically study Turing patterns (TPs) on two-dimensional surfaces with a square boundary in ${\\bf R}^3$ using a surface model for polymerized membranes. The variables used to describe the membranes..."
+        },
+        "publisher": {
+          "en": "Royal Society of Chemistry (RSC)"
+        },
+        "publication_date": "2025",
+        "publication_name": {
+          "ja": "Soft Matter",
+          "en": "Soft Matter"
+        },
+        "referee": true,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1039/d4sm01309c"
+          ],
+          "issn": [
+            "1744-683X"
+          ],
+          "e_issn": [
+            "1744-6848"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1039/d4sm01309c",
+            "is_downloadable": false
+          },
+          {
+            "@id": "http://pubs.rsc.org/en/content/articlepdf/2025/SM/D4SM01309C",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "44085980",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "scEGOT: single-cell trajectory inference framework based on entropic Gaussian mixture optimal transport",
+          "en": "scEGOT: single-cell trajectory inference framework based on entropic Gaussian mixture optimal transport"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Toshiaki Yachimura"
+            },
+            {
+              "name": "Hanbo Wang"
+            },
+            {
+              "name": "Yusuke Imoto"
+            },
+            {
+              "name": "Momoko Yoshida"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Yoji Kojima"
+            },
+            {
+              "name": "Yukihiro Yabuta"
+            },
+            {
+              "name": "Mitinori Saitou"
+            },
+            {
+              "name": "Yasuaki Hiraoka"
+            }
+          ],
+          "en": [
+            {
+              "name": "Toshiaki Yachimura"
+            },
+            {
+              "name": "Hanbo Wang"
+            },
+            {
+              "name": "Yusuke Imoto"
+            },
+            {
+              "name": "Momoko Yoshida"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Yoji Kojima"
+            },
+            {
+              "name": "Yukihiro Yabuta"
+            },
+            {
+              "name": "Mitinori Saitou"
+            },
+            {
+              "name": "Yasuaki Hiraoka"
+            }
+          ]
+        },
+        "publisher": {
+          "en": "Springer Science and Business Media LLC"
+        },
+        "publication_date": "2024-12-23",
+        "publication_name": {
+          "ja": "BMC Bioinformatics",
+          "en": "BMC Bioinformatics"
+        },
+        "volume": "25",
+        "number": "1",
+        "referee": true,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1186/s12859-024-05988-z"
+          ],
+          "e_issn": [
+            "1471-2105"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1186/s12859-024-05988-z",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://link.springer.com/content/pdf/10.1186/s12859-024-05988-z.pdf",
+            "label": "url",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://link.springer.com/article/10.1186/s12859-024-05988-z/fulltext.html",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "42290113",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Numerical study of anisotropic diffusion in Turing patterns based on Finsler geometry modeling",
+          "en": "Numerical study of anisotropic diffusion in Turing patterns based on Finsler geometry modeling"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Gildas Diguet"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Fumitake Kato"
+            },
+            {
+              "name": "Hiroshi Koibuchi"
+            },
+            {
+              "name": "Tetsuya Uchimoto"
+            }
+          ],
+          "en": [
+            {
+              "name": "Gildas Diguet"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Fumitake Kato"
+            },
+            {
+              "name": "Hiroshi Koibuchi"
+            },
+            {
+              "name": "Tetsuya Uchimoto"
+            }
+          ]
+        },
+        "publisher": {
+          "en": "American Physical Society (APS)"
+        },
+        "publication_date": "2024-01-10",
+        "publication_name": {
+          "ja": "Physical Review E",
+          "en": "Physical Review E"
+        },
+        "volume": "109",
+        "number": "1",
+        "referee": true,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1103/physreve.109.014213"
+          ],
+          "issn": [
+            "2470-0045"
+          ],
+          "e_issn": [
+            "2470-0053"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1103/physreve.109.014213",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://link.aps.org/article/10.1103/PhysRevE.109.014213",
+            "label": "url",
+            "is_downloadable": false
+          },
+          {
+            "@id": "http://harvest.aps.org/v2/journals/articles/10.1103/PhysRevE.109.014213/fulltext",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "42417508",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Nutrient-driven dedifferentiation of enteroendocrine cells promotes adaptive intestinal growth in Drosophila",
+          "en": "Nutrient-driven dedifferentiation of enteroendocrine cells promotes adaptive intestinal growth in Drosophila"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Hiroki Nagai"
+            },
+            {
+              "name": "Luis Augusto Eijy Nagai"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Ryuichiro Nakato"
+            },
+            {
+              "name": "Daiki Umetsu"
+            },
+            {
+              "name": "Erina Kuranaga"
+            },
+            {
+              "name": "Masayuki Miura"
+            },
+            {
+              "name": "Yuichiro Nakajima"
+            }
+          ],
+          "en": [
+            {
+              "name": "Hiroki Nagai"
+            },
+            {
+              "name": "Luis Augusto Eijy Nagai"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Ryuichiro Nakato"
+            },
+            {
+              "name": "Daiki Umetsu"
+            },
+            {
+              "name": "Erina Kuranaga"
+            },
+            {
+              "name": "Masayuki Miura"
+            },
+            {
+              "name": "Yuichiro Nakajima"
+            }
+          ]
+        },
+        "publisher": {
+          "en": "Elsevier BV"
+        },
+        "publication_date": "2023-09",
+        "publication_name": {
+          "ja": "Developmental Cell",
+          "en": "Developmental Cell"
+        },
+        "volume": "58",
+        "number": "18",
+        "starting_page": "1",
+        "ending_page": "18",
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1016/j.devcel.2023.08.022"
+          ],
+          "issn": [
+            "1534-5807"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1016/j.devcel.2023.08.022",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "40025468",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "All global bifurcation diagrams of stationary solutions to a phase field model",
+          "en": "All global bifurcation diagrams of stationary solutions to a phase field model"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Mori T"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Tsujikawa T"
+            },
+            {
+              "name": "Yotsutani S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Mori T"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Tsujikawa T"
+            },
+            {
+              "name": "Yotsutani S"
+            }
+          ]
+        },
+        "description": {
+          "en": "<p lang=\"fr\">&lt;p style='text-indent:20px;'&gt;We are concerned with bifurcation diagrams of stationary solutions to a phase field model proposed by Fix and followed by Caginalp. We show all the global bifurcation diagrams of stationary solutions to the model in the 1-dimension case. We see that bifurcation diagrams are surprisingly rich in variety depending on the latent heat and the initial total enthalpy. For instance, bifurcation diagrams include the secondary bifurcation point where symmetric breaking occurs, and curves which connect a limit of boundary layer solutions to the other limit of internal layer solutions.&lt;/p&gt;</p>"
+        },
+        "publisher": {
+          "en": "American Institute of Mathematical Sciences (AIMS)"
+        },
+        "publication_date": "2022-09",
+        "publication_name": {
+          "ja": "Discrete and Continuous Dynamical Systems - Series B",
+          "en": "Discrete and Continuous Dynamical Systems - Series B"
+        },
+        "volume": "28",
+        "number": "12",
+        "starting_page": "6306",
+        "ending_page": "6344",
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.3934/dcdsb.2022183"
+          ],
+          "issn": [
+            "1531-3492"
+          ],
+          "e_issn": [
+            "1553-524X"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.3934/dcdsb.2022183",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "36326181",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "en": "Multicellular model of angiogenesis",
+          "ja": "Multicellular model of angiogenesis"
+        },
+        "authors": {
+          "en": [
+            {
+              "name": "Takashi Nakazawa"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Kiyohiko Nakai"
+            },
+            {
+              "name": "Takashi Suzuki"
+            }
+          ],
+          "ja": [
+            {
+              "name": "Takashi Nakazawa"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Kiyohiko Nakai"
+            },
+            {
+              "name": "Takashi Suzuki"
+            }
+          ]
+        },
+        "publication_date": "2022-01",
+        "publication_name": {
+          "en": "AIMS Bioengineering",
+          "ja": "AIMS Bioengineering"
+        },
+        "volume": "9",
+        "number": "1",
+        "starting_page": "44",
+        "ending_page": "60",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.3934/bioeng.2022004"
+          ],
+          "issn": [
+            "2375-1495"
+          ],
+          "wos_id": [
+            "WOS:000754243100001"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.3934/bioeng.2022004",
+            "is_downloadable": false
+          },
+          {
+            "label": "web_of_science",
+            "@id": "https://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcAuth=JSTA_CEL&SrcApp=J_Gate_JST&DestLinkType=FullRecord&KeyUT=WOS:000754243100001&DestApp=WOS_CPL",
+            "is_downloadable": false
+          },
+          {
+            "@id": "http://www.aimspress.com/article/doi/10.3934/bioeng.2022004?viewType=html",
+            "is_downloadable": false,
+            "label": "url"
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "36385616",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "en": "Time Changes in the VEGF-A Concentration Gradient Lead Neovasculature to Engage in Stair-Like Growth",
+          "ja": "Time Changes in the VEGF-A Concentration Gradient Lead Neovasculature to Engage in Stair-Like Growth"
+        },
+        "authors": {
+          "en": [
+            {
+              "name": "Yukinobu Ito"
+            },
+            {
+              "name": "Dhisa Minerva"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Makoto Yoshida"
+            },
+            {
+              "name": "Takashi Suzuki"
+            },
+            {
+              "name": "Akiteru Goto"
+            }
+          ],
+          "ja": [
+            {
+              "name": "Yukinobu Ito"
+            },
+            {
+              "name": "Dhisa Minerva"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Makoto Yoshida"
+            },
+            {
+              "name": "Takashi Suzuki"
+            },
+            {
+              "name": "Akiteru Goto"
+            }
+          ]
+        },
+        "publisher": {
+          "en": "Springer Singapore"
+        },
+        "publication_date": "2021-08",
+        "publication_name": {
+          "en": "Springer Proceedings in Mathematics & Statistics",
+          "ja": "Springer Proceedings in Mathematics & Statistics"
+        },
+        "volume": "370",
+        "starting_page": "226",
+        "ending_page": "234",
+        "referee": true,
+        "published_paper_type": "in_book",
+        "identifiers": {
+          "doi": [
+            "10.1007/978-981-16-4866-3_15"
+          ],
+          "issn": [
+            "2194-1009"
+          ],
+          "e_issn": [
+            "2194-1017"
+          ],
+          "isbn": [
+            "9789811648656",
+            "9789811648663"
+          ],
+          "scopus_id": [
+            "85115171776"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1007/978-981-16-4866-3_15",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://link.springer.com/content/pdf/10.1007/978-981-16-4866-3_15",
+            "is_downloadable": false,
+            "label": "url"
+          },
+          {
+            "label": "scopus",
+            "@id": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85115171776&origin=inward",
+            "is_downloadable": false
+          },
+          {
+            "label": "scopus_citedby",
+            "@id": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85115171776&origin=inward",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "30213833",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Multilevel modeling of cell population migration cycles and response to environmental pH in <i>Bacillus subtilis</i>",
+          "en": "Multilevel modeling of cell population migration cycles and response to environmental pH in <i>Bacillus subtilis</i>"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Izumi Takagi"
+            },
+            {
+              "name": "Jun-ichi Wakita"
+            },
+            {
+              "name": "Wataru Shoji"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ],
+          "en": [
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Izumi Takagi"
+            },
+            {
+              "name": "Jun-ichi Wakita"
+            },
+            {
+              "name": "Wataru Shoji"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "last",
+          "corresponding"
+        ],
+        "description": {
+          "en": "Microbial populations are ubiquitous, many of which form robust, multicellular structures called biofilms that protect cells from environmental damage. Understanding their migration cycles is crucial for controlling target microbial populations. Here we develop a multilevel mathematical model that captures the migration cycle of Bacillus subtilis cell populations and reproduces the periodic expansion of colonies into concentric circles. We construct an input/output model that regulates cell types in response to environmental conditions; based on this, we propose a theoretical model for the generation of cell population migration cycles. We then construct a multilevel system that links the cell-level state regulation model with tissue-level partial differential equations governing cell density, signal, and resource fields. Through this approach, we successfully simulate cyclically expanding colonies as well as their environmental pH dependence. The proposed models provide a robust basis for describing highly self-regulating multicellular systems and predicting broader biofilm-related phenomena."
+        },
+        "publisher": {
+          "en": "openRxiv"
+        },
+        "publication_date": "2020-09-11",
+        "publication_name": {
+          "ja": "bioRxiv",
+          "en": "bioRxiv"
+        },
+        "identifiers": {
+          "doi": [
+            "10.1101/2020.09.11.292474"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1101/2020.09.11.292474",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://syndication.highwire.org/content/doi/10.1101/2020.09.11.292474",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "16548539",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "環境pH変動に対する枯草菌コロニーの形態変化とその優位性",
+          "en": "Morphological changes and their advantages in <I>Bacillus subtilis</I> colonies responding to environmental pH variation"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            },
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "東海林 亙"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "publication_date": "2018-08",
+        "publication_name": {
+          "ja": "数理解析研究所講究録",
+          "en": "RIMS Kokyuroku"
+        },
+        "volume": "2087",
+        "starting_page": "24",
+        "ending_page": "30",
+        "languages": [
+          "jpn"
+        ],
+        "referee": false,
+        "invited": true,
+        "published_paper_type": "international_conference_proceedings",
+        "see_also": [
+          {
+            "@id": "http://hdl.handle.net/2433/251575",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083822",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Non-invasive force measurement reveals the number of active kinesins on a synaptic vesicle precursor in axonal transport regulated by ARL-8",
+          "en": "Non-invasive force measurement reveals the number of active kinesins on a synaptic vesicle precursor in axonal transport regulated by ARL-8"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Kumiko Hayashi"
+            },
+            {
+              "name": "Shin Hasegawa"
+            },
+            {
+              "name": "Takashi Sagawa"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Shinsuke Niwa"
+            }
+          ],
+          "en": [
+            {
+              "name": "Kumiko Hayashi"
+            },
+            {
+              "name": "Shin Hasegawa"
+            },
+            {
+              "name": "Takashi Sagawa"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Shinsuke Niwa"
+            }
+          ]
+        },
+        "publisher": {
+          "en": "Royal Society of Chemistry"
+        },
+        "publication_date": "2018-02-07",
+        "publication_name": {
+          "en": "Physical Chemistry Chemical Physics"
+        },
+        "volume": "20",
+        "number": "5",
+        "starting_page": "3403",
+        "ending_page": "3410",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1039/c7cp05890j"
+          ],
+          "issn": [
+            "1463-9076"
+          ],
+          "pm_id": [
+            "29349444"
+          ],
+          "scopus_id": [
+            "85041667116"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1039/c7cp05890j",
+            "is_downloadable": false
+          },
+          {
+            "label": "pubmed",
+            "@id": "https://www.ncbi.nlm.nih.gov/pubmed/29349444",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083823",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Wataru Shoji"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Wataru Shoji"
+            }
+          ]
+        },
+        "publication_date": "2017-06",
+        "publication_name": {
+          "ja": "Development, Growth & Differentiation",
+          "en": "Development, Growth & Differentiation"
+        },
+        "volume": "59",
+        "number": "5",
+        "starting_page": "369",
+        "ending_page": "378",
+        "referee": true,
+        "invited": true,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1111/dgd.12383"
+          ],
+          "issn": [
+            "0012-1592"
+          ],
+          "e_issn": [
+            "1440-169X"
+          ],
+          "wos_id": [
+            "WOS:000406472300007"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1111/dgd.12383",
+            "is_downloadable": false
+          },
+          {
+            "label": "web_of_science",
+            "@id": "https://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcAuth=JSTA_CEL&SrcApp=J_Gate_JST&DestLinkType=FullRecord&KeyUT=WOS:000406472300007&DestApp=WOS_CPL",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/dgd.12383",
+            "label": "url",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/dgd.12383",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083824",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Self-organization of bacterial communities against environmental pH variation: Controlled chemotactic motility arranges cell population structures in biofilms",
+          "en": "Self-organization of bacterial communities against environmental pH variation: Controlled chemotactic motility arranges cell population structures in biofilms"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Wataru Shoji"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Wataru Shoji"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "corresponding"
+        ],
+        "publication_date": "2017-03",
+        "publication_name": {
+          "en": "PLOS ONE"
+        },
+        "volume": "12",
+        "number": "3",
+        "starting_page": "e0173195",
+        "ending_page": "e0173195",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1371/journal.pone.0173195"
+          ],
+          "issn": [
+            "1932-6203"
+          ],
+          "wos_id": [
+            "WOS:000396011300090"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1371/journal.pone.0173195",
+            "is_downloadable": false
+          },
+          {
+            "label": "web_of_science",
+            "@id": "https://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcAuth=JSTA_CEL&SrcApp=J_Gate_JST&DestLinkType=FullRecord&KeyUT=WOS:000396011300090&DestApp=WOS_CPL",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083825",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "枯草菌の密集分岐形態コロニーの環境pH依存性",
+          "en": "Environmental pH dependence of dense branching morphology-like colonies of <I>Bacillus subtilis</I>"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "田﨑 創平"
+            },
+            {
+              "name": "東海林 亙"
+            }
+          ],
+          "en": [
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Shoji W"
+            }
+          ]
+        },
+        "publication_date": "2016-04",
+        "publication_name": {
+          "ja": "数理解析研究所講究録",
+          "en": "RIMS Kokyuroku"
+        },
+        "volume": "1994",
+        "starting_page": "22",
+        "ending_page": "27",
+        "languages": [
+          "jpn"
+        ],
+        "referee": false,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "see_also": [
+          {
+            "@id": "http://hdl.handle.net/2433/224691",
+            "label": "url",
+            "is_downloadable": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083826",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "Interactions in mixed lipid bilayers",
+          "en": "Interactions in mixed lipid bilayers"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "publication_date": "2014-07",
+        "publication_name": {
+          "ja": "Mathematics for Industry",
+          "en": "Mathematics for Industry"
+        },
+        "volume": "1",
+        "starting_page": "265",
+        "ending_page": "274",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "invited": true,
+        "published_paper_type": "international_conference_proceedings",
+        "identifiers": {
+          "doi": [
+            "10.1007/978-4-431-54907-9_20"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1007/978-4-431-54907-9_20",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083827",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Phase-separating elastic system of mixed lipid bilayers",
+          "en": "Phase-separating elastic system of mixed lipid bilayers"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "last",
+          "corresponding"
+        ],
+        "publication_date": "2013-03",
+        "publication_name": {
+          "en": "PHYSICA D-NONLINEAR PHENOMENA"
+        },
+        "volume": "246",
+        "number": "1",
+        "starting_page": "23",
+        "ending_page": "38",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1016/j.physd.2012.12.003"
+          ],
+          "issn": [
+            "0167-2789"
+          ],
+          "wos_id": [
+            "WOS:000315324200003"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1016/j.physd.2012.12.003",
+            "is_downloadable": false
+          },
+          {
+            "label": "web_of_science",
+            "@id": "https://gateway.webofknowledge.com/gateway/Gateway.cgi?GWVersion=2&SrcAuth=JSTA_CEL&SrcApp=J_Gate_JST&DestLinkType=FullRecord&KeyUT=WOS:000315324200003&DestApp=WOS_CPL",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083828",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Stationary solutions to a strain-gradient type thermoviscoelastic system",
+          "en": "Stationary solutions to a strain-gradient type thermoviscoelastic system"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Pawlow I"
+            },
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Pawlow I"
+            },
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "last",
+          "corresponding"
+        ],
+        "publication_date": "2012-12",
+        "publication_name": {
+          "ja": "Differential and Integral Equations",
+          "en": "Differential and Integral Equations"
+        },
+        "volume": "25",
+        "number": "3-4",
+        "starting_page": "289",
+        "ending_page": "340",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "is_international_collaboration": true,
+        "see_also": [
+          {
+            "@id": "https://projecteuclid.org/euclid.die/1356012737",
+            "label": "url",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "20673931",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "paper_title": {
+          "ja": "圧縮性非粘性流体方程式のハミルトン形式とその応用",
+          "en": "Hamilton formalism to compressible non-viscous fluid equations and application"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "村上 尊広"
+            },
+            {
+              "name": "鈴木 貴"
+            },
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Murakami T"
+            },
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "publication_date": "2011-01",
+        "publication_name": {
+          "ja": "理論応用力学講演会講演論文集",
+          "en": "NCTAM"
+        },
+        "volume": "59",
+        "starting_page": "105",
+        "referee": false,
+        "invited": false,
+        "identifiers": {
+          "doi": [
+            "10.11345/japannctam.59.0.105.0"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.11345/japannctam.59.0.105.0",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "20674023",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "その他"
+        },
+        "paper_title": {
+          "ja": "Stationary states and their stability in mathematical models of non-equilibrium thermodynamics",
+          "en": "Stationary states and their stability in mathematical models of non-equilibrium thermodynamics"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "last",
+          "corresponding"
+        ],
+        "publication_date": "2010-09",
+        "publication_name": {
+          "ja": "Osaka University",
+          "en": "Osaka University"
+        },
+        "starting_page": "1",
+        "ending_page": "131",
+        "referee": true,
+        "invited": false,
+        "identifiers": {
+          "cinii_na_id": [
+            "500000534175"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "cinii_articles",
+            "@id": "http://ci.nii.ac.jp/naid/500000534175",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083829",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Stationary solutions to a thermoelastic system on shape memory materials",
+          "en": "Stationary solutions to a thermoelastic system on shape memory materials"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "last",
+          "corresponding"
+        ],
+        "publication_date": "2010-08",
+        "publication_name": {
+          "ja": "Nonlinearity",
+          "en": "Nonlinearity"
+        },
+        "volume": "23",
+        "number": "10",
+        "starting_page": "2623",
+        "ending_page": "2656",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1088/0951-7715/23/10/015"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1088/0951-7715/23/10/015",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083830",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Stationary solutions to the Falk system on shape memory alloys",
+          "en": "Stationary solutions to the Falk system on shape memory alloys"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "last",
+          "corresponding"
+        ],
+        "publication_date": "2010-05",
+        "publication_name": {
+          "ja": "Mathematical Methods in the Applied Sciences",
+          "en": "Mathematical Methods in the Applied Sciences"
+        },
+        "volume": "33",
+        "number": "8",
+        "starting_page": "994",
+        "ending_page": "1011",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1002/mma.1229"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1002/mma.1229",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "published_papers",
+      "id": "21083831",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "custom_items": {
+          "article_types": "原著論文"
+        },
+        "paper_title": {
+          "ja": "Stationary Fix-Caginalp equation with non-local term",
+          "en": "Stationary Fix-Caginalp equation with non-local term"
+        },
+        "authors": {
+          "ja": [
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "last",
+          "corresponding"
+        ],
+        "publication_date": "2009-05",
+        "publication_name": {
+          "ja": "Nonlinear Analysis",
+          "en": "Nonlinear Analysis"
+        },
+        "volume": "71",
+        "number": "3-4",
+        "starting_page": "1329",
+        "ending_page": "1349",
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "invited": false,
+        "published_paper_type": "scientific_journal",
+        "identifiers": {
+          "doi": [
+            "10.1016/j.na.2008.12.007"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1016/j.na.2008.12.007",
+            "is_downloadable": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "55716180",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "バクテリアの栄養走性によるリング形成の数理解析",
+          "en": "Mathematical analysis of ring formation driven by bacterial trophotaxis"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "李 澤旭"
+            },
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "Changwook Yoon"
+            },
+            {
+              "name": "田崎 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Zexu Li"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Changwook Yoon"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2026日本数学会秋季総合分科会",
+          "en": "MSJ Autumn Meeting 2026"
+        },
+        "publication_date": "2026-09-04",
+        "from_event_date": "2026-09-01",
+        "to_event_date": "2026-09-04"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "55716170",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌コロニー形成の数理モデル",
+          "en": "Mathematical modeling of bacterial colony formation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "長山 雅晴"
+            },
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "魚川 柊悟"
+            },
+            {
+              "name": "納谷 敬介"
+            }
+          ],
+          "en": [
+            {
+              "name": "Masaharu Nagayama"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Shugo Uokawa"
+            },
+            {
+              "name": "Keisuke Naya"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2026日本数学会秋季総合分科会",
+          "en": "MSJ Autumn Meeting 2026"
+        },
+        "publication_date": "2026-09-04",
+        "from_event_date": "2026-09-01",
+        "to_event_date": "2026-09-04"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "55697546",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細菌の細胞社会形成の数理",
+          "en": "Mathematics of bacterial community formation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2026日本数学会秋季総合分科会",
+          "en": "MSJ Autumn Meeting 2026"
+        },
+        "publication_date": "2026-09-03",
+        "from_event_date": "2026-09-01",
+        "to_event_date": "2026-09-04",
+        "invited": true,
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "神戸大学",
+          "en": "Kobe University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "53401144",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌における細胞集団の移動サイクルと環境pHへの応答",
+          "en": "Cell population migration cycle and response to environmental pH in <i>Bacillus subtilis</i>"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "高木 泉"
+            },
+            {
+              "name": "脇田 順一"
+            },
+            {
+              "name": "東海林 亙"
+            },
+            {
+              "name": "田崎 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Madoka Nakayama"
+            },
+            {
+              "name": "Izumi Takagi"
+            },
+            {
+              "name": "Jun-ichi Wakita"
+            },
+            {
+              "name": "Wataru Shoji"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2026日本数学会年会",
+          "en": "MSJ Spring Meeting 2026"
+        },
+        "publication_date": "2026-03-25",
+        "from_event_date": "2026-03-23",
+        "to_event_date": "2026-03-26",
+        "location": {
+          "ja": "東京理科大学",
+          "en": "Tokyo University of Science"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "53401111",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Optimizing nutrient-consuming motility of bacteria with mathematical model",
+          "en": "Optimizing nutrient-consuming motility of bacteria with mathematical model"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "余 沛澤"
+            },
+            {
+              "name": "田崎 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Peize Yu"
+            },
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2026日本数学会年会",
+          "en": "MSJ Spring Meeting 2026"
+        },
+        "publication_date": "2026-03-25",
+        "from_event_date": "2026-03-23",
+        "to_event_date": "2026-03-26",
+        "location": {
+          "ja": "東京理科大学",
+          "en": "Tokyo University of Science"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "51739478",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Toward completing the pattern diagram of <i>Bacillus subtilis</i> colonies",
+          "en": "Toward completing the pattern diagram of <i>Bacillus subtilis</i> colonies"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki, S."
+            }
+          ]
+        },
+        "event": {
+          "ja": "RIMS Symposium (open) \"Mathematical Modeling and Analysis of Nonlinear Phenomena of Self-Organization and Self-Collapse\" RIMS共同研究（公開型） 「自己組織化と自己崩壊の非線型現象に対する数理モデリングと解析」",
+          "en": "RIMS Symposium (open) \"Mathematical Modeling and Analysis of Nonlinear Phenomena of Self-Organization and Self-Collapse\""
+        },
+        "publication_date": "2025-11-14",
+        "from_event_date": "2025-11-11",
+        "to_event_date": "2025-11-14",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "48553405",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Mathematical analysis of motility response to resources in bacterial cell populations",
+          "en": "Mathematical analysis of motility response to resources in bacterial cell populations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S."
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S."
+            }
+          ]
+        },
+        "event": {
+          "ja": "ReaDiNet 2024: Recent Progresses in the theory of reaction and diffusion equations",
+          "en": "ReaDiNet 2024: Recent Progresses in the theory of reaction and diffusion equations"
+        },
+        "publication_date": "2024-10-22",
+        "from_event_date": "2024-10-20",
+        "to_event_date": "2024-10-25",
+        "invited": true,
+        "location": {
+          "ja": "Uni Hotel, Jeju, Korea",
+          "en": "Uni Hotel, Jeju, Korea"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "48243152",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Multilevel concepts in bacterial cell populations",
+          "en": "Multilevel concepts in bacterial cell populations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "7th Joint Conference of A3 Foresight Program on Computational and Applied Mathematics",
+          "en": "7th Joint Conference of A3 Foresight Program on Computational and Applied Mathematics"
+        },
+        "publication_date": "2024-09-01",
+        "from_event_date": "2024-08-29",
+        "to_event_date": "2024-09-02",
+        "invited": true,
+        "location": {
+          "ja": "Wuhan University, Wuhan",
+          "en": "Wuhan University, Wuhan"
+        },
+        "address_country": "CHN",
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "48243135",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations",
+          "en": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "KSMB-SMB2024SEOUL",
+          "en": "KSMB-SMB2024SEOUL"
+        },
+        "publication_date": "2024-07-05",
+        "from_event_date": "2024-06-30",
+        "to_event_date": "2024-07-05",
+        "invited": true,
+        "location": {
+          "ja": "Konkuk University, Seoul",
+          "en": "Konkuk University, Seoul"
+        },
+        "address_country": "KOR",
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "46320318",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations",
+          "en": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "Turing Symposium on Morphogenesis, 2024 — a Panorama in Turing's Sight —",
+          "en": "Turing Symposium on Morphogenesis, 2024 — a Panorama in Turing's Sight —"
+        },
+        "publication_date": "2024-02-08",
+        "from_event_date": "2024-02-08",
+        "to_event_date": "2024-02-10",
+        "invited": true,
+        "location": {
+          "ja": "Tohoku University, Sendai",
+          "en": "Tohoku University, Sendai"
+        },
+        "address_country": "JPN",
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "46592257",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "最適輸送理論を用いた細胞分化の軌跡推定について",
+          "en": "最適輸送理論を用いた細胞分化の軌跡推定について"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "谷地村 敏明"
+            },
+            {
+              "name": "井元 佑介"
+            },
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "平岡 裕章"
+            }
+          ],
+          "en": [
+            {
+              "name": "Yachimura T"
+            },
+            {
+              "name": "Imoto Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Hiraoka Y"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2023年度応用数学合同研究集会",
+          "en": "2023年度応用数学合同研究集会"
+        },
+        "publication_date": "2023-12-15",
+        "from_event_date": "2023-12-14",
+        "to_event_date": "2023-12-16"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "46592221",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "バクテリアコロニー形成モデルの構築を目指して",
+          "en": "バクテリアコロニー形成モデルの構築を目指して"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "村田 涼"
+            },
+            {
+              "name": "長山 雅晴"
+            },
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "中山 まどか"
+            }
+          ],
+          "en": [
+            {
+              "name": "Murata R"
+            },
+            {
+              "name": "Nagayama M"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2023年度応用数学合同研究集会",
+          "en": "2023年度応用数学合同研究集会"
+        },
+        "publication_date": "2023-12-14",
+        "from_event_date": "2023-12-14",
+        "to_event_date": "2023-12-16"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "44089368",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations",
+          "en": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "International Conference on Recent Developments of Theory and Methods in Mathematical Biology",
+          "en": "International Conference on Recent Developments of Theory and Methods in Mathematical Biology"
+        },
+        "publication_date": "2023-10-23",
+        "from_event_date": "2023-10-23",
+        "to_event_date": "2023-10-27",
+        "invited": true,
+        "location": {
+          "ja": "National Taiwan University",
+          "en": "National Taiwan University"
+        },
+        "address_country": "TWN",
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "43643334",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "2次元円盤領域における線形弾性作用素の固有値・固有関数",
+          "en": "Eigenpairs of the linear elasticity operator on the disk"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2023日本数学会秋季総合分科会",
+          "en": "The Mathematical Society of Japan. Autumn Meeting 2023"
+        },
+        "publication_date": "2023-09-23",
+        "from_event_date": "2023-09-20",
+        "to_event_date": "2023-09-23",
+        "invited": false
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "43649082",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の集団形態形成の実験と数理",
+          "en": "枯草菌の集団形態形成の実験と数理"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "札幌非線形現象研究会2023",
+          "en": "札幌非線形現象研究会2023"
+        },
+        "publication_date": "2023-08-30",
+        "from_event_date": "2023-08-29",
+        "to_event_date": "2023-08-31",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "43648980",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations",
+          "en": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "One-day workshop on pattern dynamics appearing in reaction-diffusion system",
+          "en": "One-day workshop on pattern dynamics appearing in reaction-diffusion system"
+        },
+        "publication_date": "2023-08-26",
+        "from_event_date": "2023-08-26",
+        "to_event_date": "2023-08-26",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "43648970",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations",
+          "en": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "10th International Congress on Industrial and Applied Mathematics (ICIAM2023)",
+          "en": "10th International Congress on Industrial and Applied Mathematics (ICIAM2023)"
+        },
+        "publication_date": "2023-08-23",
+        "from_event_date": "2023-08-20",
+        "to_event_date": "2023-08-25",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "43649001",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細菌細胞集団の形態形成に関するマルチレベル数理モデリング法",
+          "en": "Multilevel mathematical modeling methods for morphogenesis of bacterial cell populations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "反応拡散系パターンダイナミクスの新展開",
+          "en": "反応拡散系パターンダイナミクスの新展開"
+        },
+        "publication_date": "2023-06-23",
+        "from_event_date": "2023-06-22",
+        "to_event_date": "2023-06-24",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "42290129",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "腸管上皮細胞社会における脱分化現象の数理解析",
+          "en": "Mathematical analysis of dedifferentiation in the intestinal epithelial cell community"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nagai H"
+            },
+            {
+              "name": "Nagai L"
+            },
+            {
+              "name": "Nakato R"
+            },
+            {
+              "name": "Miura M"
+            },
+            {
+              "name": "Nakajima Y"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nagai H"
+            },
+            {
+              "name": "Nagai L"
+            },
+            {
+              "name": "Nakato R"
+            },
+            {
+              "name": "Miura M"
+            },
+            {
+              "name": "Nakajima Y"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2023日本数学会年会"
+        },
+        "publication_date": "2023-03-18",
+        "from_event_date": "2023-03-15",
+        "to_event_date": "2023-03-18"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "42290122",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "腸管上皮細胞社会における脱分化現象の数理解析",
+          "en": "Mathematical analysis of dedifferentiation in the intestinal epithelial cell community"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nagai H"
+            },
+            {
+              "name": "Nagai L"
+            },
+            {
+              "name": "Nakato R"
+            },
+            {
+              "name": "Umetsu D"
+            },
+            {
+              "name": "Miura M"
+            },
+            {
+              "name": "Nakajima Y"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nagai H"
+            },
+            {
+              "name": "Nagai L"
+            },
+            {
+              "name": "Nakato R"
+            },
+            {
+              "name": "Umetsu D"
+            },
+            {
+              "name": "Miura M"
+            },
+            {
+              "name": "Nakajima Y"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2022年度応用数学合同研究集会"
+        },
+        "publication_date": "2022-12-15",
+        "from_event_date": "2022-12-15",
+        "to_event_date": "2022-12-17"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "40026756",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Secondary bifurcation and the direction of bifurcation of stationary solutions to a phase field model",
+          "en": "Secondary bifurcation and the direction of bifurcation of stationary solutions to a phase field model"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "森 竜樹"
+            },
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "辻川 亨"
+            },
+            {
+              "name": "四ツ谷 晶二"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tatsuki Mori"
+            },
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Tohru Tsujikawa"
+            },
+            {
+              "name": "Shoji Yotsutani"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2022日本数学会秋季総合分科会",
+          "en": "The Mathematical Society of Japan. Autumn Meeting 2022"
+        },
+        "publication_date": "2022-09-14",
+        "from_event_date": "2022-09-13",
+        "to_event_date": "2022-09-16"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "40026634",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "腸管上皮細胞社会における脱分化現象の数理解析",
+          "en": "Mathematical analysis of dedifferentiation in the intestinal epithelial cell community"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "長井 広樹"
+            },
+            {
+              "name": "ルイスアウグストエイジ ナガイ"
+            },
+            {
+              "name": "中戸 隆一郎"
+            },
+            {
+              "name": "三浦 正幸"
+            },
+            {
+              "name": "中嶋 悠一朗"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            },
+            {
+              "name": "Hiroki Nagai"
+            },
+            {
+              "name": "Luis Augusto Eijy Nagai"
+            },
+            {
+              "name": "Ryuichiro Nakato"
+            },
+            {
+              "name": "Masayuki Miura"
+            },
+            {
+              "name": "Yu-ichiro Nakajima"
+            }
+          ]
+        },
+        "event": {
+          "ja": "日本応用数理学会2022年度年会",
+          "en": "JSIAM 2022"
+        },
+        "publication_date": "2022-09-10",
+        "from_event_date": "2022-09-08",
+        "to_event_date": "2022-09-10",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "40026382",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細胞のシグナル伝達系のデータ同化",
+          "en": "Data assimilation of a cellular signal transduction system"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "日本応用数理学会2022年度年会",
+          "en": "JSIAM 2022"
+        },
+        "publication_date": "2022-09-09",
+        "from_event_date": "2022-09-08",
+        "to_event_date": "2022-09-10",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "36326188",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "腸管上皮細胞社会の数理モデル ー脱分化の役割と腸管増大の定量的解明ー",
+          "en": "腸管上皮細胞社会の数理モデル ー脱分化の役割と腸管増大の定量的解明ー"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第4回若手ワークショップ"
+        },
+        "publication_date": "2022-01-27",
+        "from_event_date": "2022-01-26",
+        "to_event_date": "2022-01-28"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "36326195",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "The 22ND RIES-Hokudai International Symposium ‘癒’ [Yu]",
+          "en": "The 22ND RIES-Hokudai International Symposium ‘癒’ [Yu]"
+        },
+        "publication_date": "2021-12-06",
+        "from_event_date": "2021-12-06",
+        "to_event_date": "2021-12-07",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "36326192",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ],
+          "en": [
+            {
+              "name": "Sohei Tasaki"
+            }
+          ]
+        },
+        "event": {
+          "ja": "Modeling and Mathematical Analysis of Dynamics of Patterns",
+          "en": "Modeling and Mathematical Analysis of Dynamics of Patterns"
+        },
+        "publication_date": "2021-10-19",
+        "from_event_date": "2021-10-18",
+        "to_event_date": "2021-10-20",
+        "invited": true,
+        "location": {
+          "ja": "オンライン",
+          "en": "Zoom Online Meeting"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "32985320",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細胞のシグナル伝達系のデータ同化",
+          "en": "Data assimilation of a cellular signal transduction system"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "北大PDEセミナー",
+          "en": "Hokkaido University PDE Seminar"
+        },
+        "publication_date": "2021-06-25"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "32985313",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細胞のシグナル伝達系のデータ同化",
+          "en": "Data assimilation of a cellular signal transduction system"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "第5回マルチNGSオミクス解析研究会",
+          "en": "第5回マルチNGSオミクス解析研究会"
+        },
+        "publication_date": "2021-06-11",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "32985309",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "北海道大学理学研究院数学部門談話会",
+          "en": "北海道大学理学研究院数学部門談話会"
+        },
+        "publication_date": "2021-05-21"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "32985291",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "第117回HMMCセミナー",
+          "en": "117th HMMC Seminar"
+        },
+        "publication_date": "2021-05-20",
+        "from_event_date": "2021-05-20",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "32039887",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "第32回さいたま数理解析セミナー",
+          "en": "第32回さいたま数理解析セミナー"
+        },
+        "publication_date": "2020-12-26",
+        "from_event_date": "2020-12-26",
+        "to_event_date": "2020-12-26",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "30947322",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "明治非線型数理セミナー・秋の学校",
+          "en": "明治非線型数理セミナー・秋の学校"
+        },
+        "publication_date": "2020-11-24",
+        "from_event_date": "2020-11-22",
+        "to_event_date": "2020-11-24",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "30947321",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "MIMS研究集会「現象と数理モデルー数理モデリング学の形成に向けてー」",
+          "en": "MIMS Workshop \"Mathematical Modellogy\""
+        },
+        "publication_date": "2020-11-06",
+        "from_event_date": "2020-11-05",
+        "to_event_date": "2020-11-06",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "30947320",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "JSPS Core-to-Core Program “Establishing International Research Network of Mathematical Oncology”",
+          "en": "JSPS Core-to-Core Program “Establishing International Research Network of Mathematical Oncology”"
+        },
+        "publication_date": "2020-10-28",
+        "from_event_date": "2020-10-26",
+        "to_event_date": "2020-10-28",
+        "invited": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "30213795",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "データ同化による多階層生命科学",
+          "en": "Multilevel life sciences by data assimilation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "日本数理生物学会2020",
+          "en": "JSMB2020"
+        },
+        "publication_date": "2020-09-20",
+        "from_event_date": "2020-09-20",
+        "to_event_date": "2020-09-22",
+        "invited": true,
+        "location": {
+          "ja": "オンラインミーティング",
+          "en": "Online Meeting"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "30213777",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "A mathematical modeling approach to epigenetic dynamics",
+          "en": "A mathematical modeling approach to epigenetic dynamics"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "event": {
+          "ja": "9th ASHBi Colloquium",
+          "en": "9th ASHBi Colloquium"
+        },
+        "publication_date": "2020-07-28",
+        "invited": false,
+        "location": {
+          "ja": "Zoom Online Meeting",
+          "en": "Zoom Online Meeting"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "25037319",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細菌集団のライフサイクル"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ]
+        },
+        "event": {
+          "ja": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第3回若手ワークショップ"
+        },
+        "publication_date": "2020-02-13",
+        "from_event_date": "2020-02-12",
+        "to_event_date": "2020-02-13",
+        "invited": false,
+        "presentation_type": "oral_presentation",
+        "location": {
+          "ja": "KKRホテル熱海"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "25037085",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細胞のシグナル伝達系のデータ同化"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ]
+        },
+        "event": {
+          "ja": "第16回生物数学の理論とその応用"
+        },
+        "publication_date": "2020-01-27",
+        "from_event_date": "2020-01-27",
+        "to_event_date": "2020-01-31",
+        "invited": false,
+        "presentation_type": "oral_presentation",
+        "location": {
+          "ja": "京都大学数理解析研究所"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "25037266",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細菌集団のライフサイクル"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            },
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "高木 泉"
+            },
+            {
+              "name": "東海林 亙"
+            }
+          ]
+        },
+        "event": {
+          "ja": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第5回公開シンポジウム"
+        },
+        "publication_date": "2020-01-29",
+        "from_event_date": "2020-01-29",
+        "to_event_date": "2020-01-29",
+        "invited": false,
+        "presentation_type": "poster_presentation",
+        "location": {
+          "ja": "公益財団法人がん研究会"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "25036931",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の集団形態形成（第1部：細菌の細胞ダイバーシティー（講演と実演）、第2部：枯草菌の集団形態形成（講演））"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2019年度第9回明治非線型数理セミナー"
+        },
+        "publication_date": "2020-01-22",
+        "from_event_date": "2020-01-22",
+        "to_event_date": "2020-01-22",
+        "invited": true,
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "明治大学生田キャンパス"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "25036818",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の集団形態形成"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ]
+        },
+        "event": {
+          "ja": "第79回京都駅前セミナー"
+        },
+        "publication_date": "2020-01-17",
+        "from_event_date": "2020-01-17",
+        "to_event_date": "2020-01-17",
+        "invited": true,
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "キャンパスプラザ京都"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "25033972",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の細胞タイプ制御の数理モデルとヒステリシスの条件"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            },
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "高木 泉"
+            },
+            {
+              "name": "東海林 亙"
+            }
+          ]
+        },
+        "event": {
+          "ja": "2019年度応用数学合同研究集会"
+        },
+        "publication_date": "2019-12-12",
+        "from_event_date": "2019-12-12",
+        "to_event_date": "2019-12-14",
+        "invited": false,
+        "presentation_type": "oral_presentation",
+        "location": {
+          "ja": "龍谷大学"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "25047576",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Mesoderm cells collectively migrate in the form of dynamic meshwork during chick gastrulation",
+          "en": "Mesoderm cells collectively migrate in the form of dynamic meshwork during chick gastrulation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Nakaya U"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ],
+          "en": [
+            {
+              "name": "Nakaya U"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ]
+        },
+        "event": {
+          "ja": "The 42nd Annual Meeting of The Molecular Biology Society of Japan",
+          "en": "The 42nd Annual Meeting of The Molecular Biology Society of Japan"
+        },
+        "publication_date": "2019-12-04",
+        "from_event_date": "2019-12-03",
+        "to_event_date": "2019-12-06",
+        "presentation_type": "oral_presentation",
+        "location": {
+          "ja": "Fukuoka International Congress Center",
+          "en": "Fukuoka International Congress Center"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "20399635",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "（特別実験講座）細菌集団のライフサイクル",
+          "en": "Life cycle of bacterial population"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "数学と現象: Mathematics and Phenomena in Miyazaki (MPM) 2019",
+          "en": "Mathematics and Phenomena in Miyazaki (MPM) 2019"
+        },
+        "publication_date": "2019-11-16",
+        "invited": true,
+        "location": {
+          "ja": "宮崎大学",
+          "en": "Miyazaki University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "20399700",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の集団形態形成",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第17回関西学院大学数理・データ科学教育研究センター談話会",
+          "en": "17th Colloquium, Research Center for Mathematics and Data Science, Kwansei Gakuin University"
+        },
+        "publication_date": "2019-11-07",
+        "invited": true,
+        "location": {
+          "ja": "関西学院大学",
+          "en": "Kwansei Gakuin University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "20399656",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "細胞のシグナル伝達系のデータ同化シミュレーション",
+          "en": "Data assimilation simulation of a cellular signal transduction system"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "柴田 達夫"
+            },
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Shibata T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "柴田 達夫, 田﨑 創平",
+          "en": "Shibata T, Tasaki S"
+        },
+        "event": {
+          "ja": "2019年度（第29回）日本数理生物学会大会",
+          "en": "29th Annual Meeting of the Japanese Society for Mathematical Biology (JSMB), 2019"
+        },
+        "publication_date": "2019-09-15",
+        "invited": true,
+        "location": {
+          "ja": "東京工業大学",
+          "en": "Tokyo Institute of Technology"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "20399603",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "ニワトリ胚中胚葉細胞集団の動的な移動秩序形成",
+          "en": "Dynamic self-organization of migrating mesoderm cell collective during chick gastrulation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            },
+            {
+              "name": "仲矢 由紀子"
+            },
+            {
+              "name": "柴田 達夫"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平, 仲矢 由紀子, 柴田 達夫",
+          "en": "Tasaki S, Nakaya Y, Shibata T"
+        },
+        "event": {
+          "ja": "日本応用数理学会2019年度年会",
+          "en": "JSIAM Annual Meeting 2019"
+        },
+        "publication_date": "2019-09-05",
+        "invited": true,
+        "location": {
+          "ja": "東京大学",
+          "en": "The University of Tokyo"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "11953448",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Mesoderm cells collectively migrate in the form of dynamic meshwork during chick gastrulation",
+          "en": "Mesoderm cells collectively migrate in the form of dynamic meshwork during chick gastrulation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ],
+          "en": [
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Nakaya Y, Tasaki S, Isomura A, Shibata T",
+          "en": "Nakaya Y, Tasaki S, Isomura A, Shibata T"
+        },
+        "event": {
+          "ja": "EMBO-EMBL Symposium: Mechanical Forces in Development",
+          "en": "EMBO-EMBL Symposium: Mechanical Forces in Development"
+        },
+        "publication_date": "2019-07-03",
+        "invited": false,
+        "location": {
+          "ja": "EMBL, Heidelberg",
+          "en": "EMBL, Heidelberg"
+        },
+        "address_country": "DEU"
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "11953446",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "西日本非線形研究会2019",
+          "en": "西日本非線形研究会2019"
+        },
+        "publication_date": "2019-06-29",
+        "invited": false,
+        "location": {
+          "ja": "九州大学",
+          "en": "Kyushu University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "11953445",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Challenge to uncover the mystery of meshwork structure of migrating mesoderm cell during chicken gastrulation",
+          "en": "Challenge to uncover the mystery of meshwork structure of migrating mesoderm cell during chicken gastrulation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ],
+          "en": [
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Nakaya Y, Tasaki S, Isomura A, Shibata T",
+          "en": "Nakaya Y, Tasaki S, Isomura A, Shibata T"
+        },
+        "event": {
+          "ja": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第4回公開シンポジウム",
+          "en": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第4回公開シンポジウム"
+        },
+        "publication_date": "2019-06-27",
+        "invited": false,
+        "location": {
+          "ja": "理化学研究所生命機能科学研究センター",
+          "en": "RIKEN BDR"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "11953444",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "ニワトリ胚中胚葉細胞集団の動的な移動秩序形成",
+          "en": "Dynamic self-organization of migrating mesoderm cell collective"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第12回SaMPLセミナー・2019年度第3回広島大学数学科談話会",
+          "en": "第12回SaMPLセミナー・2019年度第3回広島大学数学科談話会"
+        },
+        "publication_date": "2019-06-25",
+        "invited": true,
+        "location": {
+          "ja": "広島大学",
+          "en": "Hiroshima University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "11531545",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Modeling Biological Phenomena by Parabolic PDEs and their Analysis",
+          "en": "Modeling Biological Phenomena by Parabolic PDEs and their Analysis"
+        },
+        "publication_date": "2019-06-07",
+        "invited": true,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "Renmin University of China",
+          "en": "Renmin University of China"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404893",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Roles of N-cadherin mediated cell-cell contact in collective cell migration during chick mesoderm formation",
+          "en": "Roles of N-cadherin mediated cell-cell contact in collective cell migration during chick mesoderm formation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ],
+          "en": [
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Nakaya Y, Tasaki S, Isomura A, Shibata T",
+          "en": "Nakaya Y, Tasaki S, Isomura A, Shibata T"
+        },
+        "event": {
+          "ja": "52nd Annual Meeting of the Japanese Society of Developmental Biologists",
+          "en": "52nd Annual Meeting of the Japanese Society of Developmental Biologists"
+        },
+        "publication_date": "2019-05-15",
+        "invited": false,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "poster_presentation",
+        "location": {
+          "ja": "Osaka International House",
+          "en": "Osaka International House"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404896",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の集団形態形成",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第2回はこだて現象数理研究集会",
+          "en": "第2回はこだて現象数理研究集会"
+        },
+        "publication_date": "2019-05-10",
+        "invited": true,
+        "location": {
+          "ja": "はこだて未来大学",
+          "en": "Future University Hakodate"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404898",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の細胞タイプ制御の数理モデルとヒステリシスの条件",
+          "en": "Necessary and sufficient condition for hysteresis in a mathematical model of cell type regulation of <i>Bacillus subtilis</i>"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "高木 泉"
+            },
+            {
+              "name": "東海林 亙"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Takagi I"
+            },
+            {
+              "name": "Shoji W"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田崎 創平, 中山 まどか, 高木 泉, 東海林 亙",
+          "en": "Tasaki S, Nakayama M, Takagi I, Shoji W"
+        },
+        "event": {
+          "ja": "2019日本数学会年会",
+          "en": "The Mathematical Society of Japan. Annual Meeting 2019"
+        },
+        "publication_date": "2019-03-18",
+        "invited": false,
+        "location": {
+          "ja": "東京工業大学",
+          "en": "Tokyo Institute of Technology"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404901",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "中胚葉細胞集団が移動中に織りなす網目構造の謎にせまる",
+          "en": "Challenge to uncover the mystery of meshwork structure of migrating mesoderm cell"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "仲矢 由紀子"
+            },
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "磯村 綾子"
+            },
+            {
+              "name": "柴田 達夫"
+            }
+          ],
+          "en": [
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "仲矢 由紀子, 田崎 創平, 磯村 綾子, 柴田 達夫,",
+          "en": "Nakaya Y, Tasaki S, Isomura A, Shibata T"
+        },
+        "event": {
+          "ja": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第2回若手ワークショップ",
+          "en": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第2回若手ワークショップ"
+        },
+        "publication_date": "2019-02-28",
+        "invited": false
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404899",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "中胚葉細胞集団の動的秩序形成の数理",
+          "en": "Dynamic self-organization of migrating mesoderm cell collective"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "仲矢 由紀子"
+            },
+            {
+              "name": "磯村 綾子"
+            },
+            {
+              "name": "柴田 達夫"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田崎 創平, 仲矢 由紀子, 磯村 綾子, 柴田 達夫, ",
+          "en": "Tasaki S, Nakaya Y, Isomura A, Shibata T"
+        },
+        "event": {
+          "ja": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第2回若手ワークショップ",
+          "en": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第2回若手ワークショップ"
+        },
+        "publication_date": "2019-02-28",
+        "invited": false,
+        "location": {
+          "ja": "仙台秋保 岩沼屋"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "12314193",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態とそのマルチスケールモデリング",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation and their multiscale modeling"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            },
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "東海林 亙"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平, 中山 まどか, 東海林 亙",
+          "en": "Tasaki S, Nakayama M, Shoji Y"
+        },
+        "event": {
+          "ja": "日本発生生物学会秋季シンポジウム2018",
+          "en": "JSDB Autumn Symposium 2018"
+        },
+        "publication_date": "2018-11-24",
+        "invited": false,
+        "location": {
+          "ja": "岡崎コンファレンスセンター大隅ホール",
+          "en": "Okazaki Conference Center"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404903",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "ニワトリ初期胚の中胚葉細胞が移動中に織りなす網目構造の謎にせまる",
+          "en": "Challenge to uncover the mystery of meshwork structure of migrating mesoderm cell during chicken gastrulation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "仲矢 由紀子"
+            },
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "磯村 綾子"
+            },
+            {
+              "name": "柴田 達夫"
+            }
+          ],
+          "en": [
+            {
+              "name": "Nakaya Y"
+            },
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Isomura A"
+            },
+            {
+              "name": "Shibata T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "仲矢 由紀子, 田崎 創平, 磯村 綾子, 柴田 達夫,",
+          "en": "Nakaya Y, Tasaki S, Isomura A, Shibata T"
+        },
+        "event": {
+          "ja": "日本発生生物学会秋季シンポジウム2018",
+          "en": "JSDB Autumn Symposium 2018"
+        },
+        "publication_date": "2018-11-24",
+        "invited": false,
+        "presentation_type": "poster_presentation",
+        "location": {
+          "ja": "岡崎コンファレンスセンター大隅ホール",
+          "en": "Okazaki Conference Center"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404904",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "生命現象の解析〜「分かる」を形にする、「分からない」をあぶり出す",
+          "en": "生命現象の解析〜「分かる」を形にする、「分からない」をあぶり出す"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "データサイエンスが切り拓く生命科学・生体工学の未来",
+          "en": "データサイエンスが切り拓く生命科学・生体工学の未来"
+        },
+        "publication_date": "2018-09-26",
+        "invited": true,
+        "location": {
+          "ja": "大阪大学大学院基礎工学研究科",
+          "en": "Graduate School of Engineering Science, Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404908",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Physical Biology Laboratory Seminar",
+          "en": "Physical Biology Laboratory Seminar"
+        },
+        "publication_date": "2018-03-22",
+        "invited": false,
+        "location": {
+          "ja": "RIKEN CDB",
+          "en": "RIKEN CDB"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404909",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の集団形態と細胞ダイバーシティー",
+          "en": "Morphologies and cellular diversity of <i>Bacillus subtilis</i> communities"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第1回若手ワークショップ",
+          "en": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第1回若手ワークショップ"
+        },
+        "publication_date": "2018-03-05",
+        "invited": false,
+        "location": {
+          "ja": "ニューウェルシティー湯河原",
+          "en": "Hotel New Welcity Yugawara"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404911",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の集団形態と細胞ダイバーシティー",
+          "en": "Morphologies and cellular diversity of <i>Bacillus subtilis</i> communities"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第1回公開シンポジウム",
+          "en": "新学術領域「細胞社会ダイバーシティーの統合的解明と制御」第1回公開シンポジウム"
+        },
+        "publication_date": "2018-02-18",
+        "invited": false,
+        "presentation_type": "poster_presentation",
+        "location": {
+          "ja": "大阪大学大学院基礎工学研究科",
+          "en": "Graduate School of Engineering Science, Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404913",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Theory of Biomathematics and its Applications XIV - Modelling and Analysis for Structured Population Dynamics and its Applications",
+          "en": "Theory of Biomathematics and its Applications XIV - Modelling and Analysis for Structured Population Dynamics and its Applications"
+        },
+        "publication_date": "2017-11",
+        "invited": true,
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "Masukawa Hall, Kyoto University",
+          "en": "Masukawa Hall, Kyoto University"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404915",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌の集団形態の予測と最適化",
+          "en": "枯草菌の集団形態の予測と最適化"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "土木工学とデータ科学の融合による土木構造物の革新的な健全度診断方法の開発",
+          "en": "土木工学とデータ科学の融合による土木構造物の革新的な健全度診断方法の開発"
+        },
+        "publication_date": "2017-10-24",
+        "invited": true,
+        "location": {
+          "ja": "九州大学伊都キャンパス",
+          "en": "Ito Campus, Kyushu University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404932",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "水戸数学・情報数理研究会2017",
+          "en": "水戸数学・情報数理研究会2017"
+        },
+        "publication_date": "2017-08-19",
+        "invited": false,
+        "location": {
+          "ja": "水戸中央ビル",
+          "en": "水戸中央ビル"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404997",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "時空間ダイナミクス〜生命現象における時間変化を伴う空間秩序",
+          "en": "時空間ダイナミクス〜生命現象における時間変化を伴う空間秩序"
+        },
+        "publication_date": "2017-06-02",
+        "invited": true,
+        "location": {
+          "ja": "明治大学中野キャンパス",
+          "en": "Nakano Campus, Meiji University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404998",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境変動に対する枯草菌の集団形態",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第1回数理物理・統計力学セミナー",
+          "en": "第1回数理物理・統計力学セミナー"
+        },
+        "publication_date": "2017-05-25",
+        "invited": true,
+        "location": {
+          "ja": "東北大学大学院工学研究科",
+          "en": "Graduate School of Engineering, Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10404999",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境pH変動に対する枯草菌集団の自己組織化",
+          "en": "Self-organization of <i>Bacillus subtilis</i> communities responding to environmental pH variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "拡散成分と非拡散成分が共存する反応拡散系がつくるパターン",
+          "en": "拡散成分と非拡散成分が共存する反応拡散系がつくるパターン"
+        },
+        "publication_date": "2017-02-12",
+        "invited": true,
+        "location": {
+          "ja": "東北大学川井ホール",
+          "en": "Kawai Hall, Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405011",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "環境pH変動に対する枯草菌集団の自己組織化",
+          "en": "Self-organization of <i>Bacillus subtilis</i> communities responding to environmental pH variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "数理科学と生体医工学",
+          "en": "数理科学と生体医工学"
+        },
+        "publication_date": "2016-09-01",
+        "invited": true,
+        "location": {
+          "ja": "Graduate School of Information Science, Tohoku University",
+          "en": "Graduate School of Information Science, Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405000",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation",
+          "en": "Morphologies of <i>Bacillus subtilis</i> communities responding to environmental variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "The 2016 (26th) annual meeting of the Japanese Society for Mathematical Biology",
+          "en": "The 2016 (26th) annual meeting of the Japanese Society for Mathematical Biology"
+        },
+        "publication_date": "2016-09",
+        "invited": true,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "Shiiki Hall, Kyushu University",
+          "en": "Shiiki Hall, Kyushu University"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405013",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Self-organization of microbial communities against environmental pH variation",
+          "en": "Self-organization of microbial communities against environmental pH variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S, Nakayama M, Shoji Y",
+          "en": "Tasaki S, Nakayama M, Shoji Y"
+        },
+        "event": {
+          "ja": "Mathematical Approaches to Medical and Life Sciences",
+          "en": "Mathematical Approaches to Medical and Life Sciences"
+        },
+        "publication_date": "2016-06",
+        "invited": true,
+        "location": {
+          "ja": "Kawai Hall, Tohoku University",
+          "en": "Kawai Hall, Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405014",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "枯草菌集団の危機管理戦略と動態予測",
+          "en": "枯草菌集団の危機管理戦略と動態予測"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "One day workshop 〜菌類に係るコロニーパターンの形成メカニズムの解明に向けて〜",
+          "en": "One day workshop 〜菌類に係るコロニーパターンの形成メカニズムの解明に向けて〜"
+        },
+        "publication_date": "2016-02-19",
+        "invited": true,
+        "location": {
+          "ja": "千葉大学理学部",
+          "en": "Faculty of Science, Chiba University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405018",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "用量反応関係が設計する微生物集団の自己組織化",
+          "en": "Self-organization of microbial communities designed by dose-response relationships"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "生物の動的集団の形成と制御",
+          "en": "生物の動的集団の形成と制御"
+        },
+        "publication_date": "2015-10",
+        "invited": true,
+        "location": {
+          "ja": "明治大学中野キャンパス",
+          "en": "Nakano Campus, Meiji University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405017",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "生物の戦略的自己組織化とその予測",
+          "en": "生物の戦略的自己組織化とその予測"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            },
+            {
+              "name": "中山 まどか"
+            },
+            {
+              "name": "東海林 亙"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平, 中山 まどか, 東海林 亙",
+          "en": "Tasaki S, Nakayama M, Shoji Y"
+        },
+        "event": {
+          "ja": "生物現象におけるパターン形成と数理",
+          "en": "生物現象におけるパターン形成と数理"
+        },
+        "publication_date": "2015-10",
+        "invited": true,
+        "location": {
+          "ja": "京都大学数理解析研究所",
+          "en": "RIMS, Kyoto University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405019",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "数理モデルを用いた細菌コロニーの時空間成長予測",
+          "en": "数理モデルを用いた細菌コロニーの時空間成長予測"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第1回東北ドラッグデリバリーシステム研究会・第2回プラズマ遺伝子導入・治療機器研究会「生体システムの定量的解明に基づくドラッグデリバリーシステムの開発」",
+          "en": "第1回東北ドラッグデリバリーシステム研究会・第2回プラズマ遺伝子導入・治療機器研究会「生体システムの定量的解明に基づくドラッグデリバリーシステムの開発」"
+        },
+        "publication_date": "2015-08-10",
+        "invited": true,
+        "location": {
+          "ja": "東北大学",
+          "en": "Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405021",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Effective direction of bacterial activity 1: Big difference between \"high-resistance\" and \"insensitivity\" of bacteria to environmental pH variation",
+          "en": "Effective direction of bacterial activity 1: Big difference between \"high-resistance\" and \"insensitivity\" of bacteria to environmental pH variation"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S, Nakayama M, Shoji Y",
+          "en": "Tasaki S, Nakayama M, Shoji Y"
+        },
+        "event": {
+          "ja": "-Interdisciplinary Mathematics toward Smart Innovations- Mini-workshop on Models of Directional Movement and their Analysis",
+          "en": "-Interdisciplinary Mathematics toward Smart Innovations- Mini-workshop on Models of Directional Movement and their Analysis"
+        },
+        "publication_date": "2015-03",
+        "invited": true,
+        "location": {
+          "ja": "Tohoku University",
+          "en": "Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405020",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Effective direction of bacterial activity 2: Spatio-temporal growth prediction of colonies self-organized by input-saturating positive feedback",
+          "en": "Effective direction of bacterial activity 2: Spatio-temporal growth prediction of colonies self-organized by input-saturating positive feedback"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S, Nakayama M, Shoji Y",
+          "en": "Tasaki S, Nakayama M, Shoji Y"
+        },
+        "event": {
+          "ja": "-Interdisciplinary Mathematics toward Smart Innovations- Mini-workshop on Models of Directional Movement and their Analysis",
+          "en": "-Interdisciplinary Mathematics toward Smart Innovations- Mini-workshop on Models of Directional Movement and their Analysis"
+        },
+        "publication_date": "2015-03",
+        "invited": true,
+        "location": {
+          "ja": "Tohoku University",
+          "en": "Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405022",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Growth prediction of colonies of motile bacteria",
+          "en": "Growth prediction of colonies of motile bacteria"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S, Nakayama M, Shoji Y",
+          "en": "Tasaki S, Nakayama M, Shoji Y"
+        },
+        "event": {
+          "ja": "-Interdisciplinary Mathematics toward Smart Innovations- Mathematical Approaches to Pattern Formation",
+          "en": "-Interdisciplinary Mathematics toward Smart Innovations- Mathematical Approaches to Pattern Formation"
+        },
+        "publication_date": "2014-10",
+        "invited": true,
+        "location": {
+          "ja": "Tohoku University",
+          "en": "Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405032",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Structure-preserving discretization",
+          "en": "Structure-preserving discretization"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Takagi I"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Takagi I"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S, Takagi I",
+          "en": "Tasaki S, Takagi I"
+        },
+        "event": {
+          "ja": "German-Japanese HeKKSaGOn Consortium Summer School @ Goettingen; Inference on Pattern Formation: Applications to Biology and Materials Science",
+          "en": "German-Japanese HeKKSaGOn Consortium Summer School @ Goettingen; Inference on Pattern Formation: Applications to Biology and Materials Science"
+        },
+        "publication_date": "2014-09",
+        "invited": false,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "public_discourse",
+        "location": {
+          "ja": "Goettingen University",
+          "en": "Goettingen University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405031",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Practical introduction to numerical methods for diffusion equations",
+          "en": "Practical introduction to numerical methods for diffusion equations"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Takagi I"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Takagi I"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Takagi I, Tasaki S",
+          "en": "Takagi I, Tasaki S"
+        },
+        "event": {
+          "ja": "German-Japanese HeKKSaGOn Consortium Summer School @ Goettingen; Inference on Pattern Formation: Applications to Biology and Materials Science",
+          "en": "German-Japanese HeKKSaGOn Consortium Summer School @ Goettingen; Inference on Pattern Formation: Applications to Biology and Materials Science"
+        },
+        "publication_date": "2014-09",
+        "invited": false,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "public_discourse",
+        "location": {
+          "ja": "Goettingen University",
+          "en": "Goettingen University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405030",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Prediction of motile bacterial colonies",
+          "en": "Prediction of motile bacterial colonies"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S, Nakayama M, Shoji Y",
+          "en": "Tasaki S, Nakayama M, Shoji Y"
+        },
+        "event": {
+          "ja": "German-Japanese HeKKSaGOn Consortium Summer School @ Goettingen; Inference on Pattern Formation: Applications to Biology and Materials Science",
+          "en": "German-Japanese HeKKSaGOn Consortium Summer School @ Goettingen; Inference on Pattern Formation: Applications to Biology and Materials Science"
+        },
+        "publication_date": "2014-09",
+        "invited": true,
+        "languages": [
+          "eng"
+        ],
+        "location": {
+          "ja": "Goettingen University",
+          "en": "Goettingen University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405033",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Prediction of motile bacterial colonies",
+          "en": "Prediction of motile bacterial colonies"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Nakayama M"
+            },
+            {
+              "name": "Shoji Y"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S, Nakayama M, Shoji Y",
+          "en": "Tasaki S, Nakayama M, Shoji Y"
+        },
+        "event": {
+          "ja": "Mini-workshop on Modeling, Simulation & Analysis of Pattern Formation",
+          "en": "Mini-workshop on Modeling, Simulation & Analysis of Pattern Formation"
+        },
+        "publication_date": "2014-07",
+        "invited": true,
+        "location": {
+          "ja": "Tohoku University",
+          "en": "Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405035",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Phase-separating elastic system of mixed lipid bilayers",
+          "en": "Phase-separating elastic system of mixed lipid bilayers"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Forum \"Math-for-Industry\" 2013: The Impact of Applications on Mathematics",
+          "en": "Forum \"Math-for-Industry\" 2013: The Impact of Applications on Mathematics"
+        },
+        "publication_date": "2013-11",
+        "invited": true,
+        "languages": [
+          "eng"
+        ],
+        "location": {
+          "ja": "Kyushu University",
+          "en": "Kyushu University"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405036",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Phase-separating elastic system of mixed lipid bilayers",
+          "en": "Phase-separating elastic system of mixed lipid bilayers"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "BioQuant Seminars",
+          "en": "BioQuant Seminars"
+        },
+        "publication_date": "2013-09-17",
+        "invited": true,
+        "location": {
+          "ja": "BioQuant, Heidelberg University",
+          "en": "BioQuant, Heidelberg University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405037",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Interactions between heat, phase, deformation, chemical reaction, and biological movement",
+          "en": "Interactions between heat, phase, deformation, chemical reaction, and biological movement"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "HeKKSaGOn Satellite Workshop",
+          "en": "HeKKSaGOn Satellite Workshop"
+        },
+        "publication_date": "2013-09",
+        "invited": false,
+        "location": {
+          "ja": "Goettingen University",
+          "en": "Goettingen University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405039",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "相分離弾性系とその分岐・安定性解析",
+          "en": "相分離弾性系とその分岐・安定性解析"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第6回 Math Mate セミナー",
+          "en": "第6回 Math Mate セミナー"
+        },
+        "publication_date": "2013-04-30",
+        "invited": true,
+        "location": {
+          "ja": "東北大学材料科学高等研究機構",
+          "en": "AIMR, Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405041",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "混合脂質二重膜の相分離弾性系",
+          "en": "Phase-separating elastic system of mixed lipid bilayers"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "東北大学 SMART セミナー",
+          "en": "東北大学 SMART セミナー"
+        },
+        "publication_date": "2013-04-12",
+        "invited": false,
+        "location": {
+          "ja": "Tohoku University",
+          "en": "Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405042",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "混合脂質二重膜の相分離弾性系とその分岐・安定性解析",
+          "en": "混合脂質二重膜の相分離弾性系とその分岐・安定性解析"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第5回福島応用数学研究集会",
+          "en": "第5回福島応用数学研究集会"
+        },
+        "publication_date": "2013-03",
+        "invited": true,
+        "location": {
+          "ja": "コラッセふくしま",
+          "en": "コラッセふくしま"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405043",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Second gradient energy-induced secondary bifurcations of steady states in phase-separating elastic systems",
+          "en": "Second gradient energy-induced secondary bifurcations of steady states in phase-separating elastic systems"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "The 14th Northeastern Symposium on Mathematical Analysis",
+          "en": "The 14th Northeastern Symposium on Mathematical Analysis"
+        },
+        "publication_date": "2013-02",
+        "invited": false,
+        "languages": [
+          "eng"
+        ],
+        "location": {
+          "ja": "Tohoku University",
+          "en": "Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405044",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Second gradient energy-induced secondary bifurcations of steady states in phase-separating elastic systems",
+          "en": "Second gradient energy-induced secondary bifurcations of steady states in phase-separating elastic systems"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "東北大学応用数学セミナー",
+          "en": "Tohoku University Applied Mathematics Seminar"
+        },
+        "publication_date": "2012-10-11",
+        "invited": false,
+        "location": {
+          "ja": "東北大学",
+          "en": "Tohoku University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405045",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "混合脂質二重膜の相分離弾性系",
+          "en": "Phase-separating elastic system of mixed lipid bilayers"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第7回大阪大学非線形テクノサイエンス講演会",
+          "en": "第7回大阪大学非線形テクノサイエンス講演会"
+        },
+        "publication_date": "2012-02-22",
+        "invited": false,
+        "location": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405047",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "混合脂質二重膜の相分離弾性系",
+          "en": "混合脂質二重膜の相分離弾性系"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "KSU非線形解析セミナー",
+          "en": "KSU Nonlinear Analysis Seminar"
+        },
+        "publication_date": "2012-02-21",
+        "invited": true,
+        "location": {
+          "ja": "京都産業大学",
+          "en": "Kyoto Sangyo University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405109",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "混合脂質二重膜の相分離弾性系",
+          "en": "Phase-separating elastic system of mixed lipid bilayers"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "京都駅前セミナー",
+          "en": "京都駅前セミナー"
+        },
+        "publication_date": "2011-12-09",
+        "invited": true,
+        "location": {
+          "ja": "キャンパスプラザ京都",
+          "en": "Campus Plaza Kyoto"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405111",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary solutions to a strain-gradient type thermoviscoelastic system",
+          "en": "Stationary solutions to a strain-gradient type thermoviscoelastic system"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Analysis of non-equilibrium evolution problems: selected topics in material and life sciences",
+          "en": "Analysis of non-equilibrium evolution problems: selected topics in material and life sciences"
+        },
+        "publication_date": "2011-11",
+        "invited": true,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "Eindhoven University of Technology, Eindhoven, The Netherlands",
+          "en": "Eindhoven University of Technology, Eindhoven, The Netherlands"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405110",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Formation and coarsening of microdomains in a mathematical model of mixed lipid bilayers",
+          "en": "Formation and coarsening of microdomains in a mathematical model of mixed lipid bilayers"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Analysis of non-equilibrium evolution problems: selected topics in material and life sciences",
+          "en": "Analysis of non-equilibrium evolution problems: selected topics in material and life sciences"
+        },
+        "publication_date": "2011-11",
+        "invited": true,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "poster_presentation",
+        "location": {
+          "ja": "Eindhoven University of Technology, Eindhoven, The Netherlands",
+          "en": "Eindhoven University of Technology, Eindhoven, The Netherlands"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405114",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "ある歪み勾配型熱粘弾性系における定常状態とその安定性",
+          "en": "ある歪み勾配型熱粘弾性系における定常状態とその安定性"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "変分問題セミナー",
+          "en": "変分問題セミナー"
+        },
+        "publication_date": "2011-03",
+        "invited": true,
+        "location": {
+          "ja": "首都大学東京",
+          "en": "Tokyo Metropolitan University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405113",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "生体膜上の側方拡散における曲率の効果",
+          "en": "生体膜上の側方拡散における曲率の効果"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "齋藤 卓"
+            },
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Saitou T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "齋藤 卓, 田﨑 創平",
+          "en": "Saitou T, Tasaki S"
+        },
+        "event": {
+          "ja": "第6回大阪大学非線形テクノサイエンス講演会",
+          "en": "第6回大阪大学非線形テクノサイエンス講演会"
+        },
+        "publication_date": "2011-03",
+        "invited": false,
+        "location": {
+          "ja": "大阪大学中ノ島センター",
+          "en": "Osaka University Nakanoshima Center"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405112",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "混合脂質二重膜におけるマイクロドメイン形成の数理解析",
+          "en": "Mathematical Analysis of Microdomain Formation in Mixed Lipid Bilayer Membranes"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田崎 創平"
+            },
+            {
+              "name": "齋藤 卓"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Saitou T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田崎 創平, 齋藤 卓",
+          "en": "Tasaki S, Saitou T"
+        },
+        "event": {
+          "ja": "第6回大阪大学非線形テクノサイエンス講演会",
+          "en": "第6回大阪大学非線形テクノサイエンス講演会"
+        },
+        "publication_date": "2011-03",
+        "invited": false,
+        "location": {
+          "ja": "大阪大学中ノ島センター",
+          "en": "Osaka University Nakanoshima Center"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405115",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary states and their stability in a strain-gradient type thermoviscoelastic system",
+          "en": "Stationary states and their stability in a strain-gradient type thermoviscoelastic system"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第10回松山解析セミナー",
+          "en": "第10回松山解析セミナー"
+        },
+        "publication_date": "2011-02",
+        "invited": true,
+        "location": {
+          "ja": "愛媛大学",
+          "en": "Ehime University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405116",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary states and their stability in a strain-gradient type thermoviscoelastic system",
+          "en": "Stationary states and their stability in a strain-gradient type thermoviscoelastic system"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "大阪市立大学数学研究所「複素解析セミナー」",
+          "en": "大阪市立大学数学研究所「複素解析セミナー」"
+        },
+        "publication_date": "2010-12-02",
+        "invited": false,
+        "location": {
+          "ja": "大阪市立大学",
+          "en": "Osaka City University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405117",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary states and their stability in a strain-gradient type thermoviscoelastic system",
+          "en": "Stationary states and their stability in a strain-gradient type thermoviscoelastic system"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Regularity aspects of PDE - a week for Wojciech Zajaczkowski",
+          "en": "Regularity aspects of PDE - a week for Wojciech Zajaczkowski"
+        },
+        "publication_date": "2010-09",
+        "invited": true,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "invited_oral_presentation",
+        "location": {
+          "ja": "Bedlewo Conference Center, Polish Academy of Sciences, Poland",
+          "en": "Bedlewo Conference Center, Polish Academy of Sciences, Poland"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405118",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "圧縮性非粘性流体方程式のハミルトン形式とその応用",
+          "en": "Hamilton formalism to compressible non-viscous fluid equations and application"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "村上 尊広"
+            },
+            {
+              "name": "鈴木 貴"
+            },
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Murakami T"
+            },
+            {
+              "name": "Suzuki T"
+            },
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "村上 尊広, 鈴木 貴, 田﨑 創平",
+          "en": "Murakami T, Suzuki T, Tasaki S"
+        },
+        "event": {
+          "ja": "第59回理論応用力学講演会",
+          "en": "The 59th NCTAM"
+        },
+        "publication_date": "2010-06",
+        "invited": false,
+        "location": {
+          "ja": "日本学術会議",
+          "en": "Science Council of Japan"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405120",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "形状記憶性をもつ熱弾性体に関する Pawlow モデル",
+          "en": "Pawlow's System on Thermoelastic Bodies with Shape Memory"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第5回大阪大学非線形テクノサイエンス講演会",
+          "en": "第5回大阪大学非線形テクノサイエンス講演会"
+        },
+        "publication_date": "2010-03",
+        "invited": false,
+        "location": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405119",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary solutions to the Pawlow system on shape memory materials",
+          "en": "Stationary solutions to the Pawlow system on shape memory materials"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑　創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "2010日本数学会年会",
+          "en": "The Mathematical Society of Japan. Annual Meeting 2010"
+        },
+        "publication_date": "2010-03",
+        "invited": false,
+        "location": {
+          "ja": "慶應義塾大学",
+          "en": "Keio University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405121",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary solutions to the Pawlow system on shape memory materials",
+          "en": "Stationary solutions to the Pawlow system on shape memory materials"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Second Workshop on Mathematical Science and Nonlinear Partial Differential Equations",
+          "en": "Second Workshop on Mathematical Science and Nonlinear Partial Differential Equations"
+        },
+        "publication_date": "2010-02-06",
+        "invited": false,
+        "location": {
+          "ja": "Osaka University",
+          "en": "Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405122",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary solutions to the Falk system on shape memory alloys",
+          "en": "Stationary solutions to the Falk system on shape memory alloys"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "日本数学会2009年度秋季総合分科会",
+          "en": "The Mathematical Society of Japan. Autumn Meeting 2009"
+        },
+        "publication_date": "2009-09",
+        "invited": false,
+        "location": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405123",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "非局所項をもつ Fix-Caginalp 方程式の定常問題",
+          "en": "Stationary Fix-Caginalp equation with non-local term"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "京都駅前セミナー",
+          "en": "京都駅前セミナー"
+        },
+        "publication_date": "2009-05-22",
+        "invited": true,
+        "location": {
+          "ja": "キャンパスプラザ京都",
+          "en": "Campus Plaza Kyoto"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405124",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "形状記憶合金に関する Falk モデルの定常解",
+          "en": "Stationary Solutions to the Falk System on Shape Memory Alloys"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第4回大阪大学非線形テクノサイエンス講演会",
+          "en": "第4回大阪大学非線形テクノサイエンス講演会"
+        },
+        "publication_date": "2009-03",
+        "invited": false,
+        "location": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405126",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Nonlocal eigenvalue problems in phase transition",
+          "en": "Nonlocal eigenvalue problems in phase transition"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Workshop on Mathematical Science and Nonlinear Partial Differential Equations",
+          "en": "Workshop on Mathematical Science and Nonlinear Partial Differential Equations"
+        },
+        "publication_date": "2009-02-14",
+        "invited": false,
+        "location": {
+          "ja": "Osaka University",
+          "en": "Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405125",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary Fix-Caginalp equation with non-local term",
+          "en": "Stationary Fix-Caginalp equation with non-local term"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "若手のための偏微分方程式と数学解析",
+          "en": "若手のための偏微分方程式と数学解析"
+        },
+        "publication_date": "2009-02",
+        "invited": true,
+        "location": {
+          "ja": "九州大学",
+          "en": "Kyushu University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405127",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary Fix-Caginalp equation with non-local term",
+          "en": "Stationary Fix-Caginalp equation with non-local term"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "変分問題セミナー",
+          "en": "変分問題セミナー"
+        },
+        "publication_date": "2009-01",
+        "invited": true,
+        "location": {
+          "ja": "首都大学東京",
+          "en": "Tokyo Metropolitan University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405128",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary Fix-Caginalp equation with non-local term",
+          "en": "Stationary Fix-Caginalp equation with non-local term"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Workshop on Stationary Problems in Nonlinear Partial Differential Equations",
+          "en": "Workshop on Stationary Problems in Nonlinear Partial Differential Equations"
+        },
+        "publication_date": "2008-12",
+        "invited": true,
+        "location": {
+          "ja": "Kobe University",
+          "en": "Kobe University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405129",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "非局所項をもつ Fix-Caginalp 方程式の定常問題",
+          "en": "Stationary Fix-Caginalp equation with non-local term"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "大阪大学数学教室微分方程式セミナー",
+          "en": "大阪大学数学教室微分方程式セミナー"
+        },
+        "publication_date": "2008-11-28",
+        "invited": false,
+        "location": {
+          "ja": "大阪大学",
+          "en": "Osaka University"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405134",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary Fix-Caginalp equation with non-local term",
+          "en": "Stationary Fix-Caginalp equation with non-local term"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "日本数学会2008年度秋季総合分科会",
+          "en": "The Mathematical Society of Japan. Autumn Meeting 2008"
+        },
+        "publication_date": "2008-09-26",
+        "invited": false
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405130",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Stationary Fix-Caginalp equation with non-local term",
+          "en": "Stationary Fix-Caginalp equation with non-local term"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "Tasaki S"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "Tasaki S",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "Third Euro-Japan Workshop on blow-up",
+          "en": "Third Euro-Japan Workshop on blow-up"
+        },
+        "publication_date": "2008-09-09",
+        "invited": false,
+        "languages": [
+          "eng"
+        ],
+        "presentation_type": "poster_presentation",
+        "location": {
+          "ja": "Tohoku University",
+          "en": "Tohoku University"
+        },
+        "is_international_presentation": true
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405136",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "形状記憶合金に関する Falk モデルの定常状態",
+          "en": "Steady states for the Falk model system of shape memory alloys"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第3回大阪大学非線形テクノサイエンス講演会",
+          "en": "第3回大阪大学非線形テクノサイエンス講演会"
+        },
+        "publication_date": "2008-03",
+        "invited": false,
+        "location": {
+          "ja": "千里ライフサイエンスセンター",
+          "en": "Senri Life Science Center"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405138",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "Caginalp-Fix 方程式の定常問題",
+          "en": "Caginalp-Fix 方程式の定常問題"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平",
+          "en": "Tasaki S"
+        },
+        "event": {
+          "ja": "第30回上越教育大学における微分方程式セミナー",
+          "en": "第30回上越教育大学における微分方程式セミナー"
+        },
+        "publication_date": "2007-08",
+        "invited": false,
+        "location": {
+          "ja": "上越教育大学",
+          "en": "Joetsu University of Education"
+        }
+      }
+    },
+    {
+      "type": "presentations",
+      "id": "10405139",
+      "merge": {
+        "display": "disclosed",
+        "major_achievement": false,
+        "presentation_title": {
+          "ja": "非等温相転移モデルの定常問題",
+          "en": "Stationary problems for non-isothermal phase transition models"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "田﨑 創平"
+            },
+            {
+              "name": "鈴木 貴"
+            }
+          ],
+          "en": [
+            {
+              "name": "Tasaki S"
+            },
+            {
+              "name": "Suzuki T"
+            }
+          ]
+        },
+        "presenters_text": {
+          "ja": "田﨑 創平, 鈴木 貴",
+          "en": "Tasaki S, Suzuki T"
+        },
+        "event": {
+          "ja": "第2回大阪大学非線形テクノサイエンス講演会",
+          "en": "第2回大阪大学非線形テクノサイエンス講演会"
+        },
+        "publication_date": "2007-03",
+        "invited": false,
+        "location": {
+          "ja": "千里ライフサイエンスセンター",
+          "en": "Senri Life Science Center"
+        }
+      }
+    }
+  ]
+}
