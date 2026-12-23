@@ -1,199 +1,389 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-lang="ja">
 <head>
-		<!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-		<!-- Icon -->
-		<meta name="msapplication-config" content="./icns/browserconfig.xml" />
-		<meta name="msapplication-TileColor" content="#ffffff">
-		<meta name="msapplication-TileImage" content="/icns/mstile-144x144.png">
-		<meta name="theme-color" content="#f5deb3">
-		<link rel="icon" type="image/x-icon" href="./icns/favicon.ico">
-		<link rel="apple-touch-icon" sizes="180x180" href="./icns/apple-touch-icon-180x180.png">
-		<link rel="mask-icon" href="./icns/safari-icon.svg" color="#555" />
-		<link rel="icon" type="image/png" sizes="192x192" href="./icns/android-chrome-192x192.png">
-		<link rel="manifest" href="./icns/manifest.json">
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
-		<link rel="stylesheet" href="css/st1.css" type="text/css">
-		<!--<link rel="stylesheet" href="css/font-awesome.css" type="text/css">-->
-
-<title>
-田崎創平のウェブページ
-</title>
-
-<script type="text/javascript" src="js/jquery.min.js"></script>
-<script type="text/javascript" src="js/footerFixed.js"></script>
-<!--[if lte IE 8]>
-<script src="js/jquery.backgroundSize.js"></script>
-<script>
-$(function() {
-$("div.contents").css({backgroundSize: "cover"});
-});
-</script>
-<![endif]-->
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>田崎研究室 | Tasaki Lab — 超階層数理科学 (Transhierarchical Mathematical Science)</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-	<!--menu-->
-	  <div class="fixed-top">
-	  <div align="center">
-	  <nav class="navbar navbar-bg" id="top">
-	  </nav>
-	  </div>
-	  </div>
+  <!-- 本体背景：細胞のように漂い・ゆがむ軽量アニメーション -->
+  <div class="tlani-bgcell" data-tlani-bgcell data-count="18" aria-hidden="true"></div>
+  <!-- 背景アニメーションの上に重ねるテクスチャタイリング -->
+  <div class="bg-texture-overlay" aria-hidden="true"></div>
 
-	    <div class="fixed-top">
-	    <div align="center">
-	    <nav class="navbar navbar-logo" id="top">
-	    	<div align="left">
-	    	<a href="https://sohei-tasaki.github.io/" style="border: 0px">
-	    		<span style="font-size: 200%; font-weight: 700; line-height: 65px;">
-	    <img src="img/logoasq.png" height="51" class="d-inline-block align-top" alt="">
-	    			Sohei Tasaki
-	    		</span>
-	    	</a>
-	    </div>
-	    	<div align="left">
-	    	<button class="navbar-toggler" type="button"
-	          data-toggle="collapse"
-	          data-target="#navmenu1"
-	          aria-controls="navmenu1"
-	          aria-expanded="false"
-	          aria-label="Toggle navigation">
-	        <span class="navbar-toggler-icon"></span>
-	    	</button>
-	    	 </div>
-	    	<div class="collapse navbar-collapse" id="navmenu1">
-	    	 <div class="navbar-nav">
-	    		<a class="nav-item nav-link" href="https://sohei-tasaki.github.io/">Home</a>
-	    		<a class="nav-item nav-link" href="news.html">News</a>
-	    		<a class="nav-item nav-link" href="research.html">Research</a>
-	    		<a class="nav-item nav-link" href="publications.html">Publications</a>
-	    		<a class="nav-item nav-link" href="links.html">Links</a>
-	    		<a class="nav-item nav-link" href="contact.html">Contact</a>
-	    		<a class="nav-item nav-link" href="index_en.html">English</a>
-	    	 </div>
-	     </div>
-	    </nav>
-	    </div>
-	  </div>
-	<!--end of menu-->
+  <!-- ヘッダー＆ナビゲーション -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="site-logo">
+        <img src="assets/logo.svg" alt="Tasaki Lab Logo" class="logo-mark" width="36" height="36">
+        <div class="logo-text">
+          <span class="logo-main">Tasaki Lab</span>
+          <span class="logo-sub" lang="ja">田崎研究室｜超階層数理科学</span>
+          <span class="logo-sub" lang="en">Transhierarchical Mathematical Science</span>
+        </div>
+      </a>
 
-<!--container-->
-<div id="container">
+      <nav class="site-nav">
+        <a href="#research">Research</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#members">Members</a>
+        <a href="#contact">Contact</a>
+        <button id="lang-toggle" class="lang-btn" aria-label="Switch Language">
+          <span lang="ja">English</span>
+          <span lang="en">日本語</span>
+        </button>
+      </nav>
+    </div>
+  </header>
 
-<!--contents-->
-<div id="contents">
-<table class="theme" align="center"><tr><td>
-	<div id="general">
-		<table class="topnavsp" align="center">
-		</table>
-	</div>
+  <!-- ファーストビュー（Hero） -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="hero-affiliation" lang="ja">北海道大学 大学院理学研究院 数学部門｜超階層数理科学研究室</p>
+        <p class="hero-affiliation" lang="en">Department of Mathematics, Faculty of Science, Hokkaido University | Transhierarchical Mathematical Science Lab</p>
 
+        <h1 class="hero-title" lang="ja">
+          生命は、一体どのように、何を目指して、<br>自己を作り上げているのでしょうか。
+        </h1>
+        <h1 class="hero-title" lang="en">
+          How and toward what end does life<br>construct and organize itself?
+        </h1>
 
+        <p class="hero-lead" lang="ja">
+          分子・細胞から集団・組織へと連なる多階層（マルチレベル）な現象を貫く数理構造を捉え、数学・情報科学・物理学・生命科学の融合によって普遍的原理の追求と多様性の発見に挑む<strong>「超階層数理科学」</strong>を推進しています。
+        </p>
+        <p class="hero-lead" lang="en">
+          We advance <strong>Transhierarchical Mathematical Science</strong>—a multilevel mathematical approach bridging molecular, cellular, and collective scales by integrating mathematics, information science, physics, and biology to uncover universal principles and emergent diversity.
+        </p>
 
+        <!-- 研究キーワードのタグ表示 -->
+        <div class="keyword-tags">
+          <span>Transhierarchical Mathematical Science</span>
+          <span>Multilevel Mathematical Science</span>
+          <span>Applied Mathematics</span>
+          <span>Mathematical Life Sciences</span>
+          <span>Mathematical Biology</span>
+          <span>Mathematical Modeling</span>
+          <span>Mathematical Analysis</span>          
+          <span>Self-Organization</span>
+          <span>Pattern Formation</span>
+          <span>Microbiology</span>
+          <span>Bacteriology</span>
+        </div>
+      </div>
 
+      <!-- 
+      <div class="hero-emblem" aria-hidden="true">
+        <img src="assets/logo.svg" alt="">
+      </div>
+      -->
 
-<!--main-->
-	<div id="general">
-	 <div align="center">
-		<table class="theme" align="left">
-			<tr><td class="title">
-				<h1>田崎創平のウェブページです。</h1>
-				<hr class="h1">
-			</td></tr>
-			<tr><td class="title"><span style="font-size: 100%;">
-生命は、一体どのように、何を目指して、自己を作り上げているのでしょうか。
-私は数学、情報科学、物理学、生命科学など様々な視点から研究を進めています。
-普遍的原理の追求と多様性の発見、科学研究の異なる思想を融合します。</span>
-			</td></tr>
-    </table>
-	 </div>
-	</div>
+      
+<div class="box">
+  <div class="tower-float">
+    <div class="loader-container">
+      <!-- 最下層の下に敷く接地影（不要なら削除可） -->
+      <!-- <div class="base-shadow"></div> -->
 
-  <div id="general">
-	 <div align="center">
-		<table class="theme" align="left">
-      <tr><td class="title">
-<b>研究分野</b><br>
-<span style="font-size: 80%;">
-応用数学、数理生命科学、微生物学</span>
-			</td></tr>
-      <tr><td class="title">
-<b>研究キーワード</b><br>
-<span style="font-size: 80%;">
-枯草菌、コロニーパターン、バイオフィルム、自己組織化、細胞多様性、遺伝子制御ネットワーク、エピゲノム、リプログラミング、形態形成、集団運動、非平衡熱力学、相転移、相分離、熱弾性、粘弾性、形状記憶合金、脂質二重膜、パターン形成、数理モデル、微分方程式、変分法、分岐理論、数値解析、データ解析、定量的データ解析、位相的データ解析、クラスター分析、データ同化、スパースモデリング、ネットワーク推定、モデル推定</span>
-			</td></tr>
-      <tr><td class="title">
-    <b>所属学会</b><br>
-    <span style="font-size: 80%;">
-    日本数学会、日本応用数理学会</span>
-      </td></tr>
-		</table>
-	 </div>
-	</div>
+      <!-- 5層の中心を貫く軸と尾付きの光の粒（3粒） -->
+      <div class="center-axis"></div>
+      <div class="core-dot core-dot--1"></div>
+      <div class="core-dot core-dot--2"></div>
+      <div class="core-dot core-dot--3"></div>
 
+      <!-- 1層目：最下層（最小） -->
+      <div class="layer" style="--i: 0;">
+        <div class="outer-ring"></div>
+        <div class="middle-ring"></div>
+        <div class="inner-pulse"></div>
+        <div class="center-dots">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
 
-	<div id="general">
-		<div align="center">
-		<table class="theme" align="left">
-			<tr><td class="title">
-			<span style="font-size: 300%;">
-				<img src="img/tasaki_s.jpg" width="152px" border="0" />
-			</span>
-		</td></tr>
-		<tr><td class="title"><span style="font-size: 100%;">
-				<span style="font-size: 100%;">
-					<b>田崎 創平</b><br>
-					北海道大学 理学研究院数学部門 准教授<br>
-					<hr class="base" align="left">
-					<b>Sohei Tasaki</b><br>
-					Associate Professor<br>
-					Department of Mathematics, Faculty of Science<br>
-					Hokkaido University
-				</span>
-			</div>
-			</td></tr>
-		</table>
-	 </div>
-<!--end of main-->
+      <!-- 2層目 -->
+      <div class="layer" style="--i: 1;">
+        <div class="outer-ring"></div>
+        <div class="middle-ring"></div>
+        <div class="inner-pulse"></div>
+        <div class="center-dots">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
 
+      <!-- 3層目：中層 -->
+      <div class="layer" style="--i: 2;">
+        <div class="outer-ring"></div>
+        <div class="middle-ring"></div>
+        <div class="inner-pulse"></div>
+        <div class="center-dots">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
 
+      <!-- 4層目 -->
+      <div class="layer" style="--i: 3;">
+        <div class="outer-ring"></div>
+        <div class="middle-ring"></div>
+        <div class="inner-pulse"></div>
+        <div class="center-dots">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
 
-
-
-<div id="general"><div align="center"><table class="ldm" align="left"><tr><td class="title">- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - </td></tr></table></div></div>
-</td></tr></table>
+      <!-- 5層目：最上層（最大） -->
+      <div class="layer" style="--i: 4;">
+        <div class="outer-ring"></div>
+        <div class="middle-ring"></div>
+        <div class="inner-pulse"></div>
+        <div class="center-dots">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
-<!--end of contents-->
 
-</div>
-<!--end of container-->
+        
 
-<!--containerf-->
-<div id="containerf">
+    </div>
+  </section>
 
-<!--footer-->
-<div id="footer">
-<div id="copyright">
-	<p id="pageTop"><a href="#"><span style="font-size: 400%;"><i class="fa fa-chevron-circle-up"></i></span></a></p>
-	<p>
-		<i class="fa fa-copyright"></i> Sohei Tasaki 2019
-	</p>
-</div>
-</div>
-<!--end of footer-->
+  <main class="container site-main">
 
-</div>
-<!--end of containerf-->
+    <!-- 研究の3本柱（Research） -->
+    <section id="research" class="section">
+      <h2 class="section-title">Research</h2>
+      <div class="research-grid">
+        <article class="card">
+          <div class="card-num">01</div>
+          <h3 lang="ja">マルチレベルな数理モデリング</h3>
+          <h3 lang="en">Multilevel Mathematical Modeling</h3>
+          <p lang="ja">
+            生命の成り立ち・自然環境・人間社会など、単一階層だけで解明できない複雑な対象に、階層を連結するマルチレベルな数理モデルシステムを構築します。<!-- 対象は多岐にわたり、微生物コロニー、バイオフィルム、遺伝子・細胞・臓器間ネットワーク、細胞集団運動といった細胞社会ダイナミクスや、個人から集団、地域・国家までつながる人間社会、多様なイベントからなる人生設計とウェルビーイングなどがあります。-->
+          </p>
+          <p lang="en">
+            We construct multilevel mathematical modeling frameworks that bridge hierarchical levels to address complex phenomena—such as biological organization, the natural environment, and human society—that cannot be fully explained at a single level alone.
+          </p>
+        </article>
 
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
-</body></html>
+
+        <article class="card">
+          <div class="card-num">02</div>
+          <h3 lang="ja">階層を連結する数理データ解析</h3>
+          <h3 lang="en">Cross-Hierarchical Mathematical &amp; Data Analysis</h3>
+          <p lang="ja">
+            最新の数学・数値解析・データ分析を駆使し、数理モデルを多角的に解析します。解析対象を駆動する核を抽出することで、現象を正確に理解・予測・制御します。<!--様々な統計手法、微分方程式や力学系、グラフ理論などに加えて完全新規の解析理論を確立し、非局所相互作用・階層連結などの困難に挑みます。-->
+          </p>
+          <p lang="en">
+            We conduct multifaceted analyses of mathematical models using state-of-the-art methods in mathematics, numerical analysis, and data science. By extracting the core mechanisms driving these phenomena, we aim to accurately understand, predict, and control them.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-num">03</div>
+          <h3 lang="ja">実験・データ収集の多階層化</h3>
+          <h3 lang="en">Multilevel Experimentation &amp; Data Collection</h3>
+          <p lang="ja">
+            数理モデルに基づいて、新たな知の創出に向けた多階層のデータ収集を提案します。モデルの進化と実験計測の新規企画・最適化の組合せにより研究に革新をもたらします。
+          </p>
+          <p lang="en">
+            Guided by mathematical models, we propose multilevel data collection strategies to generate new scientific insights. By integrating model refinement with the design and optimization of novel experimental measurements, we drive innovation in research.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- News（data/news.json から自動読み込み） -->
+    <section id="news" class="section">
+      <h2 class="section-title">News</h2>
+      <ul id="news-list" class="news-list">
+        <!-- JSによって挿入されます -->
+      </ul>
+    </section>
+
+    <!-- Publications（researchmap API から自動読み込み） -->
+    <!--
+    <section id="publications" class="section">
+      <div class="section-header-flex">
+        <h2 class="section-title">Publications &amp; Talks</h2>
+        <div class="filter-buttons" role="group" aria-label="Filter publications">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="paper">Papers</button>
+          <button class="filter-btn" data-filter="talk">Talks</button>
+        </div>
+      </div>
+
+      <div id="pub-list" class="pub-container">
+        <p class="loading-text">Loading publications from researchmap...</p>
+      </div>
+
+      <p class="rm-note">
+        <span lang="ja">※直近5年分を表示しています。全業績は <a href="https://researchmap.jp/sohei_tasaki/" target="_blank" rel="noopener">researchmap</a> をご覧ください。</span>
+        <span lang="en">*Showing the latest 5 years. See <a href="https://researchmap.jp/sohei_tasaki/" target="_blank" rel="noopener">researchmap</a> for the full list.</span>
+      </p>
+    </section>
+    -->
+    
+    <!-- Publications（ローカルの data/publications.json から読み込み） -->
+    <section id="publications" class="section">
+      <div class="section-header-flex">
+        <h2 class="section-title">Publications &amp; Talks</h2>
+        <div class="filter-buttons" role="group" aria-label="Filter publications">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="paper">Papers</button>
+          <button class="filter-btn" data-filter="talk">Talks</button>
+        </div>
+      </div>
+
+      <div id="pub-list" class="pub-container">
+        <p class="loading-text">Loading publications...</p>
+      </div>
+
+      <p class="rm-note">
+        <span lang="ja">
+          ※直近5年分を表示しています。最新情報は
+          <a href="https://researchmap.jp/sohei_tasaki/" target="_blank" rel="noopener">researchmap</a>
+          をご覧ください。<span id="pub-updated-ja"></span>
+        </span>
+        <span lang="en">
+          *Showing the latest 5 years by default. For the latest updates, visit
+          <a href="https://researchmap.jp/sohei_tasaki/" target="_blank" rel="noopener">researchmap</a>.
+          <span id="pub-updated-en"></span>
+        </span>
+        <br>
+        <a href="https://researchmap.jp/" target="_blank" rel="noopener">Powered by researchmap</a>
+      </p>
+    </section>
+
+    <!-- Members & Join Us -->
+    <section id="members" class="section">
+      <h2 class="section-title">Members &amp; Join Us</h2>
+      <div class="members-box">
+        <div class="pi-info">
+          <span class="role-badge">PI / Associate Professor</span>
+          <h3 lang="ja">田崎 創平 <span class="en-sub">Sohei Tasaki</span></h3>
+          <h3 lang="en">Sohei Tasaki</h3>
+          <p lang="ja">北海道大学 大学院理学研究院 数学部門 准教授</p>
+          <p lang="en">Associate Professor, Department of Mathematics, Faculty of Science, Hokkaido University</p>
+          <p class="societies" lang="ja">所属学会：日本数学会、日本応用数理学会</p>
+          <p class="societies" lang="en">Societies: Mathematical Society of Japan (MSJ), Japan Society for Industrial and Applied Mathematics (JSIAM)</p>
+        </div>
+
+        <div class="join-info">
+          <h4 lang="ja">研究室配属・共同研究をご希望の方へ</h4>
+          <h4 lang="en">For Prospective Students &amp; Collaborators</h4>
+          <p lang="ja">
+            当研究室では、数学・物理学・情報科学・生物学など多様なバックグラウンドを持つ大学院生・学部生を歓迎します。マルチレベルな現象の数理モデリングからデータ解析・実験との連携まで、興味に応じたテーマ設定が可能です。
+          </p>
+          <p lang="en">
+            We welcome graduate and undergraduate students from diverse backgrounds, including mathematics, physics, computer science, and biology. Research topics can be tailored to your interests, ranging from multilevel mathematical modeling and data analysis to interdisciplinary experimental collaboration. 
+          </p>
+        </div>
+      
+        <div class="students-info">
+          <h4 lang="ja">学生 <span class="en-sub">Students</span></h4>
+          <h4 lang="en">Students</h4>
+          <ul class="student-list">
+            <li class="student-item">
+              <span class="grade-badge">D2</span>
+              <span lang="ja">余 沛泽</span>
+              <span lang="en">Peize Yu</span>
+            </li>
+            <li class="student-item">
+              <span class="grade-badge">D2</span>
+              <span lang="ja">李 澤旭</span>
+              <span lang="en">Zexu Li</span>
+            </li>
+            <li class="student-item">
+              <span class="grade-badge">D1</span>
+              <span lang="ja">辻本 陽斗</span>
+              <span lang="en">Haruto Tsujimoto</span>
+            </li>
+            <li class="student-item">
+              <span class="grade-badge">M2</span>
+              <span lang="ja">Yiwei Li</span>
+              <span lang="en">Yiwei Li</span>
+            </li>
+            <li class="student-item">
+              <span class="grade-badge">M1</span>
+              <span lang="ja">森 星大</span>
+              <span lang="en">Shota Mori</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Links -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact &amp; Links</h2>
+      <div class="contact-grid">
+        <div>
+          <p lang="ja"><strong>所在地：</strong>〒060-0810 北海道札幌市北区北10条西8丁目 北海道大学 大学院理学研究院 数学部門</p>
+          <p lang="en"><strong>Address:</strong> Department of Mathematics, Faculty of Science, Hokkaido University, Kita 10, Nishi 8, Kita-ku, Sapporo 060-0810, Japan</p>
+          <p><strong>Email:</strong> tasaki [at] math.sci.hokudai.ac.jp</p>
+        </div>
+        <div class="ext-links">
+          <a href="https://researchmap.jp/sohei_tasaki/" target="_blank" rel="noopener">researchmap &rarr;</a>
+          <a href="https://scholar.google.com/citations?user=V2iPVgoAAAAJ" target="_blank" rel="noopener">Google Scholar &rarr;</a>
+          <a href="https://orcid.org/0000-0002-4259-0075" target="_blank" rel="noopener">ORCiD &rarr;</a>
+          <a href="https://www.math.sci.hokudai.ac.jp/" target="_blank" rel="noopener">Hokkaido Univ. Math &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="copyright-year">2026</span> Sohei Tasaki / Transhierarchical Mathematical Science Lab. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
