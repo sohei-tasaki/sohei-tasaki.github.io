@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 62 400 400" width="64" height="64">
+  <defs>
+    <linearGradient id="fav-tl" x1="144" y1="80" x2="273" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FABA20" />
+      <stop offset="52%" stop-color="#F5A00D" />
+      <stop offset="100%" stop-color="#F1830B" />
+    </linearGradient>
+    <linearGradient id="fav-l1" x1="99" y1="141" x2="413" y2="229" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2BB5F3" />
+      <stop offset="100%" stop-color="#1AACED" />
+    </linearGradient>
+    <linearGradient id="fav-l2" x1="99" y1="192" x2="413" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B9CE0" />
+      <stop offset="100%" stop-color="#058DD0" />
+    </linearGradient>
+    <linearGradient id="fav-l3" x1="99" y1="238" x2="413" y2="321" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0975CC" />
+      <stop offset="100%" stop-color="#165DD3" />
+    </linearGradient>
+    <linearGradient id="fav-l4" x1="99" y1="284" x2="413" y2="367" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3EA5" />
+      <stop offset="100%" stop-color="#1E3C94" />
+    </linearGradient>
+    <linearGradient id="fav-l5" x1="99" y1="330" x2="413" y2="413" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A3070" />
+      <stop offset="100%" stop-color="#132144" />
+    </linearGradient>
+  </defs>
+
+  <g>
+    <polygon points="135,146 99,164 135,182" fill="url(#fav-l1)" />
+    <polygon points="230,141 230,229 142,185" fill="url(#fav-l1)" />
+    <polygon points="282,141 370,185 282,229" fill="url(#fav-l1)" />
+    <polygon points="377,146 413,164 377,182" fill="url(#fav-l1)" />
+    <polygon points="99,210 134.5,192.25 230,240 230,275.5" fill="url(#fav-l2)" />
+    <polygon points="413,210 377.5,192.25 282,240 282,275.5" fill="url(#fav-l2)" />
+    <polygon points="99,256 134.5,238.25 230,286 230,321.5" fill="url(#fav-l3)" />
+    <polygon points="413,256 377.5,238.25 282,286 282,321.5" fill="url(#fav-l3)" />
+    <polygon points="99,302 134.5,284.25 230,332 230,367.5" fill="url(#fav-l4)" />
+    <polygon points="413,302 377.5,284.25 282,332 282,367.5" fill="url(#fav-l4)" />
+    <polygon points="99,348 134.5,330.25 230,378 230,413.5" fill="url(#fav-l5)" />
+    <polygon points="377,330 413,348 377,366" fill="url(#fav-l5)" />
+    <polygon points="256,80 144,136 144,174 239,126.5 239,440.5 368,376 368,338 273,385.5 273,126.5 368,174 368,136" fill="url(#fav-tl)" />
+  </g>
+</svg>
