@@ -37,7 +37,7 @@ body {
 
 /* --- 本体背景：細胞アニメーション (.tlani-bgcell) --- */
 .tlani-bgcell {
-  --c1: hsl(195 78% 52%);  /* 細胞の色（白背景でも視認しやすいトーン） */
+  --c1: hsl(195 78% 52%);  /* 細胞の色 */
   position: fixed;
   inset: 0;
   z-index: 0;
@@ -97,7 +97,7 @@ body {
   /*background-size: 1000px 2160px; /* タイリングサイズ（横 縦） */
   /*background-size: 2160px; /* タイリングサイズ（横 縦） */
   /*background-size: screenWidth*2 screenWidth*3; /* タイリングサイズ（原寸は 554px） */	
-  opacity: 0.72;                /* 透け具合（0.5〜0.85 の範囲でお好みに調整） */
+  opacity: 0.72;                /* 透け具合（0.5〜0.85 の範囲で調整） */
 }
 
 /* 背景レイヤーの上にコンテンツを配置 */
@@ -109,7 +109,6 @@ body {
   z-index: 2;
 }
 
-/* --- 日英切り替え制御 --- */
 html[data-lang="ja"] [lang="en"] {
   display: none !important;
 }
@@ -210,7 +209,6 @@ html[data-lang="en"] [lang="ja"] {
   transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
 }
 
-/* 言語切替ボタン */
 .lang-btn:hover {
   color: var(--hover-text);
   border-color: var(--hover);
