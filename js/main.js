@@ -379,7 +379,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
         b.style.width = b.style.height = s + "px";
         b.style.left = Math.random() * 100 + "%";
-        b.style.top = Math.random() * 100 + "%";
+		b.style.top = Math.random() * 100 + "%";
+				
+        var t = Math.random();
+        var r = Math.round(19 + (30 - 19) * t);
+        var g = Math.round(42 + (178 - 42) * t);
+        var bl = Math.round(82 + (242 - 82) * t);
+        b.style.setProperty('--c1', 'rgb(' + r + ',' + g + ',' + bl + ')');				
 
         if (still) {
           b.style.opacity = op;
